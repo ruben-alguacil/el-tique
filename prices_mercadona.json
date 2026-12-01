@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-11-30T16:32:19Z",
-  "product_count": 4700,
+  "updated_at": "2026-12-01T23:26:18Z",
+  "product_count": 4698,
   "products": [
     {
       "id": "4241",
@@ -939,8 +939,8 @@
       "name": "Mayonesa Ybarra",
       "packaging": "Bote",
       "category": "Aceite, especias y salsas · Mayonesa, ketchup y mostaza",
-      "price": 2.45,
-      "reference_price": "4.90",
+      "price": 2.25,
+      "reference_price": "4.50",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/17038/mayonesa-ybarra-bote"
     },
@@ -1559,8 +1559,8 @@
       "name": "Agua mineral grande Bezoya",
       "packaging": null,
       "category": "Agua y refrescos · Agua",
-      "price": 4.5,
-      "reference_price": "0.50",
+      "price": 4.62,
+      "reference_price": "0.51",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27314/agua-mineral-grande-bezoya-mineralizacion-muy-debil-pack-6"
     },
@@ -1569,8 +1569,8 @@
       "name": "Agua mineral grande Bezoya",
       "packaging": "Botella",
       "category": "Agua y refrescos · Agua",
-      "price": 0.75,
-      "reference_price": "0.50",
+      "price": 0.77,
+      "reference_price": "0.51",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27230/agua-mineral-grande-bezoya-mineralizacion-muy-debil-botella"
     },
@@ -2499,8 +2499,8 @@
       "name": "Refresco Coca-Cola zero azúcar zero cafeína",
       "packaging": null,
       "category": "Agua y refrescos · Refresco de cola",
-      "price": 9.36,
-      "reference_price": "2.36",
+      "price": 11.64,
+      "reference_price": "2.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/26997/refresco-coca-cola-zero-zero-pack-12"
     },
@@ -2609,8 +2609,8 @@
       "name": "Refresco Coca-Cola zero azúcar zero cafeína",
       "packaging": null,
       "category": "Agua y refrescos · Refresco de cola",
-      "price": 9.36,
-      "reference_price": "2.36",
+      "price": 11.64,
+      "reference_price": "2.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/26997/refresco-coca-cola-zero-zero-pack-12"
     },
@@ -2899,8 +2899,8 @@
       "name": "Refresco Fanta naranja",
       "packaging": null,
       "category": "Agua y refrescos · Refresco de naranja y de limón",
-      "price": 3.9,
-      "reference_price": "0.98",
+      "price": 3.4,
+      "reference_price": "0.85",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/17542/refresco-fanta-naranja"
     },
@@ -4199,8 +4199,8 @@
       "name": "Nuez natural Hacendado",
       "packaging": "Paquete",
       "category": "Aperitivos · Frutos secos y fruta desecada",
-      "price": 3.7,
-      "reference_price": "6.17",
+      "price": 3.5,
+      "reference_price": "5.83",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/34606/nuez-natural-hacendado-paquete"
     },
@@ -4329,8 +4329,8 @@
       "name": "Cocktail frutos secos tostados con sal Hacendado",
       "packaging": "Paquete",
       "category": "Aperitivos · Frutos secos y fruta desecada",
-      "price": 2.8,
-      "reference_price": "14.00",
+      "price": 2.6,
+      "reference_price": "13.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/21928/cocktail-tostado-con-sal-hacendado-compuesto-almendras-cacahuetes-nueces-pecanas-anacardos-paquete"
     },
@@ -4609,8 +4609,8 @@
       "name": "Aperitivo de patata sabor original Pringles",
       "packaging": "Bote",
       "category": "Aperitivos · Patatas fritas y snacks",
-      "price": 2.65,
-      "reference_price": "16.06",
+      "price": 1.9,
+      "reference_price": "11.52",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/33555/aperitivo-patata-sabor-original-pringles-bote"
     },
@@ -4619,8 +4619,8 @@
       "name": "Aperitivo de patata sabor crema agria y cebolla Pringles",
       "packaging": "Bote",
       "category": "Aperitivos · Patatas fritas y snacks",
-      "price": 2.65,
-      "reference_price": "16.06",
+      "price": 1.9,
+      "reference_price": "11.52",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/33556/aperitivo-patata-sabor-crema-agria-cebolla-pringles-bote"
     },
@@ -6905,16 +6905,6 @@
       "url": "https://tienda.mercadona.es/product/17705/barritas-crujientes-crunchy-milk-hacendado-con-relleno-cereales-chocolate-con-leche-paquete"
     },
     {
-      "id": "18240",
-      "name": "Bombones de chocolate con leche Cream Avellana Senzza",
-      "packaging": "Paquete",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 2.2,
-      "reference_price": "16.30",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18240/bombones-chocolate-con-leche-cream-avellana-senzza-paquete"
-    },
-    {
       "id": "12157",
       "name": "Bombones Ferrero Rocher",
       "packaging": "Caja",
@@ -8335,6 +8325,16 @@
       "url": "https://tienda.mercadona.es/product/47489/esponja-anatomica-bebes-deliplus-paquete"
     },
     {
+      "id": "18600",
+      "name": "Polvos corporales Deliplus",
+      "packaging": "Bote",
+      "category": "Bebé · Higiene y cuidado",
+      "price": 1.8,
+      "reference_price": "9.00",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18600/polvos-corporales-deliplus-bote"
+    },
+    {
       "id": "52856",
       "name": "Bastoncillos algodón para bebés Deliplus",
       "packaging": "Caja",
@@ -8729,8 +8729,8 @@
       "name": "Cerveza especial San Miguel",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza",
-      "price": 5.4,
-      "reference_price": "1.36",
+      "price": 9.0,
+      "reference_price": "2.27",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66026/cerveza-especial-san-miguel-pack-12"
     },
@@ -8739,8 +8739,8 @@
       "name": "Cerveza especial San Miguel",
       "packaging": "Lata",
       "category": "Bodega · Cerveza",
-      "price": 0.5,
-      "reference_price": "1.52",
+      "price": 0.75,
+      "reference_price": "2.27",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27103/cerveza-especial-san-miguel-lata"
     },
@@ -8909,8 +8909,8 @@
       "name": "Cerveza reserva 1925 Alhambra",
       "packaging": "Pack-6",
       "category": "Bodega · Cerveza",
-      "price": 7.98,
-      "reference_price": "4.03",
+      "price": 8.1,
+      "reference_price": "4.09",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27150/cerveza-reserva-1925-alhambra-pack-6"
     },
@@ -8929,8 +8929,8 @@
       "name": "Cerveza clásica Mahou",
       "packaging": null,
       "category": "Bodega · Cerveza",
-      "price": 10.92,
-      "reference_price": "1.82",
+      "price": 10.98,
+      "reference_price": "1.83",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66588/cerveza-clasica-mahou-pack-6"
     },
@@ -8939,8 +8939,8 @@
       "name": "Cerveza clásica Mahou",
       "packaging": "Botella",
       "category": "Bodega · Cerveza",
-      "price": 1.82,
-      "reference_price": "1.82",
+      "price": 1.83,
+      "reference_price": "1.83",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27151/cerveza-clasica-mahou-botella"
     },
@@ -8989,8 +8989,8 @@
       "name": "Cerveza Heineken",
       "packaging": "Pack-6",
       "category": "Bodega · Cerveza",
-      "price": 3.72,
-      "reference_price": "2.48",
+      "price": 3.84,
+      "reference_price": "2.56",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27114/cerveza-heineken-pack-6"
     },
@@ -8999,8 +8999,8 @@
       "name": "Cerveza Heineken",
       "packaging": "Botellín",
       "category": "Bodega · Cerveza",
-      "price": 0.7,
-      "reference_price": "2.80",
+      "price": 0.65,
+      "reference_price": "2.60",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/70745/cerveza-heineken-botellin"
     },
@@ -9129,8 +9129,8 @@
       "name": "Cerveza Corona",
       "packaging": "Pack-6",
       "category": "Bodega · Cerveza",
-      "price": 7.32,
-      "reference_price": "3.70",
+      "price": 7.5,
+      "reference_price": "3.79",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/52723/cerveza-corona-pack-6"
     },
@@ -9139,8 +9139,8 @@
       "name": "Cerveza Corona",
       "packaging": "Botellín",
       "category": "Bodega · Cerveza",
-      "price": 1.39,
-      "reference_price": "4.21",
+      "price": 1.42,
+      "reference_price": "4.30",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/52724/cerveza-corona-botellin"
     },
@@ -9349,8 +9349,8 @@
       "name": "Cerveza sin alcohol Mahou",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza sin alcohol",
-      "price": 7.56,
-      "reference_price": "1.91",
+      "price": 6.96,
+      "reference_price": "1.76",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66560/cerveza-sin-alcohol-mahou-pack-12"
     },
@@ -9429,8 +9429,8 @@
       "name": "Cerveza 0,0% sin alcohol rubia Mahou",
       "packaging": null,
       "category": "Bodega · Cerveza sin alcohol",
-      "price": 6.0,
-      "reference_price": "2.27",
+      "price": 5.52,
+      "reference_price": "2.09",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/17629/cerveza-sin-gluten-00-sin-alcohol-rubia-mahou"
     },
@@ -9853,16 +9853,6 @@
       "reference_price": "9.07",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/18734/licor-roditas-royal-swan-botella"
-    },
-    {
-      "id": "13610",
-      "name": "Licor mora sin alcohol Pi.omka",
-      "packaging": "Botella",
-      "category": "Bodega · Licores",
-      "price": 3.0,
-      "reference_price": "4.29",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/13610/licor-mora-sin-alcohol-piomka-botella"
     },
     {
       "id": "21889",
@@ -13139,8 +13129,8 @@
       "name": "Longaniza magro fresca",
       "packaging": "Bandeja",
       "category": "Carne · Embutido",
-      "price": 3.0,
-      "reference_price": "5.60",
+      "price": 2.94,
+      "reference_price": "5.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/6040/longaniza-magro-fresca-bandeja"
     },
@@ -14099,8 +14089,8 @@
       "name": "Cereales copos de trigo integral y arroz Special K Classic",
       "packaging": "Caja",
       "category": "Cereales y galletas · Cereales",
-      "price": 3.25,
-      "reference_price": "7.22",
+      "price": 2.4,
+      "reference_price": "5.33",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/35707/cereales-copos-trigo-integral-arroz-special-k-classic-kelloggs-caja"
     },
@@ -16279,8 +16269,8 @@
       "name": "Chorizo sarta dulce extra de León Hacendado",
       "packaging": "Pieza",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 4.2,
-      "reference_price": "12.00",
+      "price": 4.0,
+      "reference_price": "11.43",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/23145/chorizo-sarta-extra-ahumado-leon-pieza"
     },
@@ -16289,8 +16279,8 @@
       "name": "Chorizo sarta picante extra de León Hacendado",
       "packaging": "Pieza",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 4.2,
-      "reference_price": "12.00",
+      "price": 4.0,
+      "reference_price": "11.43",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/23146/chorizo-sarta-extra-picante-ahumado-leon-pieza"
     },
@@ -16329,8 +16319,8 @@
       "name": "Cabecero de lomo Hacendado lonchas",
       "packaging": null,
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 2.7,
-      "reference_price": "18.00",
+      "price": 2.6,
+      "reference_price": "17.33",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/86442/cabecero-lomo-hacendado-lonchas"
     },
@@ -18085,6 +18075,16 @@
       "url": "https://tienda.mercadona.es/product/50395/queso-fresco-villalon-mezcla-hacendado-tarrina"
     },
     {
+      "id": "60963",
+      "name": "Queso fresco cottage semidesnatado de vaca Hacendado",
+      "packaging": "Tarrina",
+      "category": "Charcutería y quesos · Queso untable, fresco y especialidades",
+      "price": 1.35,
+      "reference_price": "6.75",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/60963/queso-fresco-cottage-semidesnatado-vaca-hacendado-tarrina"
+    },
+    {
       "id": "17463",
       "name": "Queso fresco de vaca QuesPro Hacendado",
       "packaging": "Tarrina",
@@ -19679,8 +19679,8 @@
       "name": "Almeja Hacendado congelada",
       "packaging": "Paquete",
       "category": "Congelados · Marisco",
-      "price": 1.9,
-      "reference_price": "4.22",
+      "price": 1.75,
+      "reference_price": "3.89",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/60874/almeja-hacendado-congelada-paquete"
     },
@@ -19699,8 +19699,8 @@
       "name": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
       "packaging": "Paquete",
       "category": "Congelados · Pescado",
-      "price": 5.3,
-      "reference_price": "8.83",
+      "price": 5.15,
+      "reference_price": "8.58",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/62228/filetes-merluza-cabo-sin-piel-hacendado-ultracongelados-paquete"
     },
@@ -19819,8 +19819,8 @@
       "name": "Porciones de bacalao sin piel MareDeus ultracongeladas",
       "packaging": "Paquete",
       "category": "Congelados · Pescado",
-      "price": 7.7,
-      "reference_price": "19.25",
+      "price": 6.9,
+      "reference_price": "17.25",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/62049/porciones-bacalao-punto-sal-maredeus-ultracongelado-paquete"
     },
@@ -20295,16 +20295,6 @@
       "url": "https://tienda.mercadona.es/product/16562/fingers-merluza-hacendado-ultracongelados-paquete"
     },
     {
-      "id": "16433",
-      "name": "Rollitos crujientes Crispy Rolls de langostino Hacendado ultracongelados",
-      "packaging": "Caja",
-      "category": "Congelados · Rebozados",
-      "price": 2.7,
-      "reference_price": "12.50",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/16433/rollitos-crujientes-crispy-rolls-langostino-hacendado-ultracongelados-caja"
-    },
-    {
       "id": "63238",
       "name": "Aritos de surimi a la romana Hacendado ultracongelados",
       "packaging": "Paquete",
@@ -20453,6 +20443,16 @@
       "reference_price": "21.94",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/63373/torpedos-langostino-hacendado-ultracongelados-paquete"
+    },
+    {
+      "id": "16433",
+      "name": "Rollitos crujientes Crispy Rolls de langostino Hacendado ultracongelados",
+      "packaging": "Caja",
+      "category": "Congelados · Rebozados",
+      "price": 2.7,
+      "reference_price": "12.50",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/16433/rollitos-crujientes-crispy-rolls-langostino-hacendado-ultracongelados-caja"
     },
     {
       "id": "63739",
@@ -21039,8 +21039,8 @@
       "name": "Tacos de pota al ajillo Hacendado",
       "packaging": "Pack-3",
       "category": "Conservas, caldos y cremas · Atún y otras conservas de pescado",
-      "price": 3.2,
-      "reference_price": "13.33",
+      "price": 3.05,
+      "reference_price": "12.71",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/18729/tacos-pota-ajillo-hacendado-pack-3"
     },
@@ -22009,8 +22009,8 @@
       "name": "Caldo de pollo Hacendado",
       "packaging": "Brik",
       "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 0.75,
-      "reference_price": "0.75",
+      "price": 0.7,
+      "reference_price": "0.70",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/7313/caldo-pollo-hacendado-brick"
     },
@@ -22049,8 +22049,8 @@
       "name": "Fumet caldo de pescado Hacendado",
       "packaging": "Botella",
       "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 3.0,
-      "reference_price": "3.16",
+      "price": 2.9,
+      "reference_price": "3.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/22081/fumet-caldo-pescado-hacendado-botella"
     },
@@ -22063,16 +22063,6 @@
       "reference_price": "0.90",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/52768/caldo-cocido-hacendado-brick"
-    },
-    {
-      "id": "13998",
-      "name": "Caldo de carne con sofrito Hacendado",
-      "packaging": "Brik",
-      "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 1.8,
-      "reference_price": "1.80",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/13998/caldo-carne-con-sofrito-hacendado-brick"
     },
     {
       "id": "18499",
@@ -24239,8 +24229,8 @@
       "name": "Maquinillas de afeitar desechables Gillette Blue Plus 2 hojas",
       "packaging": "Paquete",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 3.4,
-      "reference_price": "0.57",
+      "price": 3.0,
+      "reference_price": "0.50",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/73006/maquinillas-afeitar-desechables-gillette-blue-plus-2-hojas-paquete"
     },
@@ -24259,8 +24249,8 @@
       "name": "Maquinillas de afeitar desechables Gillette Sensor Comfort 3 hojas",
       "packaging": "Paquete",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 4.85,
-      "reference_price": "0.97",
+      "price": 5.6,
+      "reference_price": "1.12",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/73002/maquinillas-afeitar-desechables-gillette-sensor-comfort-3-hojas-paquete"
     },
@@ -24309,8 +24299,8 @@
       "name": "Maquinilla de afeitar recargable Gillette Fusion Sport 5 hojas",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 8.4,
-      "reference_price": "8.40",
+      "price": 9.0,
+      "reference_price": "9.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/52645/maquinilla-afeitar-recargable-gillette-fusion-sport-5-hojas-caja"
     },
@@ -24319,8 +24309,8 @@
       "name": "Maquinilla de afeitar recargable Gillette Mach Sport 3 hojas",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 9.95,
-      "reference_price": "9.95",
+      "price": 9.3,
+      "reference_price": "9.30",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/52647/maquinilla-afeitar-recargable-gillette-mach-sport-3-hojas-incluye-tres-recambios-caja"
     },
@@ -24339,8 +24329,8 @@
       "name": "Maquinilla de afeitar recargable Gillette Labs Body + Intimate 2 hojas",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 9.7,
-      "reference_price": "9.70",
+      "price": 16.9,
+      "reference_price": "16.90",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/17618/maquinilla-afeitar-recargable-gillette-labs-body-intimate-2-hojas-contiene-soporte-magnetico-caja"
     },
@@ -24399,8 +24389,8 @@
       "name": "Recambios maquinilla de afeitar Gillette Labs Body + Intimate",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
-      "price": 16.9,
-      "reference_price": "5.63",
+      "price": 15.35,
+      "reference_price": "5.12",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/17619/recambios-maquinilla-afeitar-gillette-labs-body-intimate-2-hojas-caja"
     },
@@ -25283,6 +25273,26 @@
       "reference_price": "100.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/16383/gel-facial-seborregulador-antimarcas-deliplus-oil-free-pieles-grasas-con-tendencia-acneica-bote"
+    },
+    {
+      "id": "18419",
+      "name": "Parches hidrogel para ojos Antiarrugas Deliplus con oro y péptidos",
+      "packaging": "Paquete",
+      "category": "Cuidado facial y corporal · Cuidado e higiene facial",
+      "price": 1.75,
+      "reference_price": "0.88",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/18419/parches-hidrogel-ojos-antiarrugas-deliplus-con-oro-peptidos-paquete"
+    },
+    {
+      "id": "18891",
+      "name": "Parches hidrogel para ojos con péptidos Deliplus",
+      "packaging": "Paquete",
+      "category": "Cuidado facial y corporal · Cuidado e higiene facial",
+      "price": 1.75,
+      "reference_price": "0.88",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/18891/parches-hidrogel-ojos-con-peptidos-deliplus-paquete"
     },
     {
       "id": "9784",
@@ -27149,8 +27159,8 @@
       "name": "Compresa normal Evax Cottonlike con alas",
       "packaging": "Paquete",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.35,
-      "reference_price": "0.14",
+      "price": 3.85,
+      "reference_price": "0.12",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/86352/compresa-con-alas-normal-evax-cotton-like-fresh-paquete"
     },
@@ -27159,8 +27169,8 @@
       "name": "Compresa super Evax Cottonlike con alas",
       "packaging": "Paquete",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.35,
-      "reference_price": "0.18",
+      "price": 3.85,
+      "reference_price": "0.16",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/86353/compresa-con-alas-super-evax-cotton-like-fresh-paquete"
     },
@@ -27169,8 +27179,8 @@
       "name": "Compresa normal Evax Cottonlike sin alas",
       "packaging": "Paquete",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.2,
-      "reference_price": "0.18",
+      "price": 3.9,
+      "reference_price": "0.16",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/16293/compresa-sin-alas-normal-evax-cotton-like-paquete"
     },
@@ -27345,16 +27355,6 @@
       "url": "https://tienda.mercadona.es/product/47352/protegeslip-maxi-deliplus-dry-caja"
     },
     {
-      "id": "47480",
-      "name": "Protegeslip de incontinencia pequeño Deliplus",
-      "packaging": "Caja",
-      "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 3.1,
-      "reference_price": "0.09",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/47480/protegeslip-incontinencia-deliplus-pequeno-caja"
-    },
-    {
       "id": "23798",
       "name": "Tampones regular Tampax Compak con aplicador",
       "packaging": "Caja",
@@ -27373,16 +27373,6 @@
       "reference_price": "0.18",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/23800/tampones-super-tampax-compak-con-aplicador-caja"
-    },
-    {
-      "id": "23799",
-      "name": "Tampones super plus Tampax Compak con aplicador",
-      "packaging": "Caja",
-      "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 5.75,
-      "reference_price": "0.22",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/23799/tampones-super-plus-tampax-compak-con-aplicador-caja"
     },
     {
       "id": "47319",
@@ -27429,8 +27419,8 @@
       "name": "Tampones regular Tampax Pearl con aplicador",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.9,
-      "reference_price": "0.20",
+      "price": 4.4,
+      "reference_price": "0.18",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/20281/tampones-regular-tampax-pearl-con-aplicador-caja"
     },
@@ -27439,8 +27429,8 @@
       "name": "Tampones super Tampax Pearl con aplicador",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.9,
-      "reference_price": "0.20",
+      "price": 4.4,
+      "reference_price": "0.18",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/20288/tampones-super-tampax-pearl-con-aplicador-caja"
     },
@@ -27449,8 +27439,8 @@
       "name": "Tampones super plus Tampax Pearl con aplicador",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 4.9,
-      "reference_price": "0.20",
+      "price": 4.4,
+      "reference_price": "0.18",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/20290/tampones-super-plus-tampax-pearl-con-aplicador-caja"
     },
@@ -28193,16 +28183,6 @@
       "reference_price": "77.08",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/14948/mini-eau-parfum-mujer-flor-mayo-diamond-frasco"
-    },
-    {
-      "id": "19948",
-      "name": "Eau de parfum mujer Crystal My Soul",
-      "packaging": "Frasco",
-      "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 11.0,
-      "reference_price": "110.00",
-      "reference_unit": "100 ml",
-      "url": "https://tienda.mercadona.es/product/19948/eau-parfum-mujer-my-soul-crystal-frasco"
     },
     {
       "id": "19951",
@@ -29459,7 +29439,7 @@
       "name": "Plátano macho",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.84,
+      "price": 0.87,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3132/platano-macho-pieza"
@@ -29489,7 +29469,7 @@
       "name": "Manzana Golden",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.42,
+      "price": 0.44,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3028/manzana-golden-pieza"
@@ -29529,7 +29509,7 @@
       "name": "Manzana roja dulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.4,
+      "price": 0.42,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8177/manzana-roja-dulce-pieza"
@@ -29569,7 +29549,7 @@
       "name": "Pera Limonera",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.53,
+      "price": 0.56,
       "reference_price": "2.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza"
@@ -29599,7 +29579,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.17,
+      "price": 3.41,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29609,7 +29589,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 5.59,
+      "price": 5.76,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29699,7 +29679,7 @@
       "name": "Pomelo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.84,
+      "price": 0.87,
       "reference_price": "3.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3202/pomelo-pieza"
@@ -29709,7 +29689,7 @@
       "name": "Kiwi verde",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.37,
+      "price": 0.4,
       "reference_price": "3.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3820/kiwi-verde-pieza"
@@ -29749,7 +29729,7 @@
       "name": "Piña",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.82,
+      "price": 3.61,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3076/pina-pieza"
@@ -29799,8 +29779,8 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.41,
-      "reference_price": "5.25",
+      "price": 3.28,
+      "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
     },
@@ -29869,7 +29849,7 @@
       "name": "Kaki",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.58,
+      "price": 0.6,
       "reference_price": "2.15",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3914/caqui-persimon-pieza"
@@ -29979,8 +29959,8 @@
       "name": "Endibias",
       "packaging": null,
       "category": "Fruta y verdura · Lechuga y ensalada preparada",
-      "price": 2.0,
-      "reference_price": "4.44",
+      "price": 2.05,
+      "reference_price": "4.56",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69591/endibias-bandeja"
     },
@@ -30239,7 +30219,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.02,
+      "price": 0.97,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -30259,7 +30239,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.08,
+      "price": 2.11,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30349,7 +30329,7 @@
       "name": "Tomate ensalada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.54,
+      "price": 0.59,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -30359,7 +30339,7 @@
       "name": "Tomate canario",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.42,
+      "price": 0.4,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69968/tomate-canario-pieza"
@@ -30439,7 +30419,7 @@
       "name": "Rama de Tomates",
       "packaging": "Granel",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.67,
+      "price": 1.65,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel"
@@ -30449,7 +30429,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.67,
+      "price": 1.63,
       "reference_price": "3.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30479,7 +30459,7 @@
       "name": "Pepino",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.35,
+      "price": 0.33,
       "reference_price": "1.85",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69584/pepino-pieza"
@@ -30529,7 +30509,7 @@
       "name": "Pimiento rojo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.96,
+      "price": 0.99,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
@@ -30559,7 +30539,7 @@
       "name": "Calabacín blanco",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.73,
+      "price": 0.7,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69339/calabacin-blanco-pieza"
@@ -30589,7 +30569,7 @@
       "name": "Coliflor",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.77,
+      "price": 2.64,
       "reference_price": "2.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69220/coliflor-pieza"
@@ -30629,7 +30609,7 @@
       "name": "Col lombarda",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.9,
+      "price": 2.0,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza"
@@ -30765,16 +30745,6 @@
       "url": "https://tienda.mercadona.es/product/69286/cebollino-bandeja"
     },
     {
-      "id": "17818",
-      "name": "Preparado de verdura Tradicional cortado y lavado",
-      "packaging": "Paquete",
-      "category": "Fruta y verdura · Verdura",
-      "price": 2.4,
-      "reference_price": "6.00",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/17818/preparado-verdura-tradicional-cortado-lavado-paquete"
-    },
-    {
       "id": "69730",
       "name": "Espinacas cortadas y lavadas",
       "packaging": "Paquete",
@@ -30789,7 +30759,7 @@
       "name": "Brócoli",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.24,
+      "price": 1.32,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza"
@@ -30849,7 +30819,7 @@
       "name": "Alcachofa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.78,
+      "price": 0.82,
       "reference_price": "4.85",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69623/alcachofa-pieza"
@@ -30939,8 +30909,8 @@
       "name": "Maíz dulce en mazorca cocido",
       "packaging": "Paquete",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.55,
-      "reference_price": "3.44",
+      "price": 1.6,
+      "reference_price": "3.56",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69469/maiz-dulce-mazorca-cocido-paquete"
     },
@@ -30993,6 +30963,16 @@
       "reference_price": "6.25",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69423/salteado-pimientos-cebolla-hacendado-paquete"
+    },
+    {
+      "id": "17818",
+      "name": "Preparado de verdura Tradicional cortado y lavado",
+      "packaging": "Paquete",
+      "category": "Fruta y verdura · Verdura",
+      "price": 2.4,
+      "reference_price": "6.00",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/17818/preparado-verdura-tradicional-cortado-lavado-paquete"
     },
     {
       "id": "69737",
@@ -31129,7 +31109,7 @@
       "name": "Huevos de codorniz",
       "packaging": "Paquete",
       "category": "Huevos, leche y mantequilla · Huevos",
-      "price": 1.85,
+      "price": 1.75,
       "reference_price": "0.10",
       "reference_unit": "dc",
       "url": "https://tienda.mercadona.es/product/31011/huevos-codorniz-paquete"
@@ -38059,8 +38039,8 @@
       "name": "Almeja Hacendado congelada",
       "packaging": "Paquete",
       "category": "Marisco y pescado · Marisco",
-      "price": 1.9,
-      "reference_price": "4.22",
+      "price": 1.75,
+      "reference_price": "3.89",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/60874/almeja-hacendado-congelada-paquete"
     },
@@ -38199,8 +38179,8 @@
       "name": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
       "packaging": "Paquete",
       "category": "Marisco y pescado · Pescado congelado",
-      "price": 5.3,
-      "reference_price": "8.83",
+      "price": 5.15,
+      "reference_price": "8.58",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/62228/filetes-merluza-cabo-sin-piel-hacendado-ultracongelados-paquete"
     },
@@ -38269,8 +38249,8 @@
       "name": "Porciones de bacalao sin piel MareDeus ultracongeladas",
       "packaging": "Paquete",
       "category": "Marisco y pescado · Pescado congelado",
-      "price": 7.7,
-      "reference_price": "19.25",
+      "price": 6.9,
+      "reference_price": "17.25",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/62049/porciones-bacalao-punto-sal-maredeus-ultracongelado-paquete"
     },
@@ -38415,16 +38395,6 @@
       "url": "https://tienda.mercadona.es/product/16562/fingers-merluza-hacendado-ultracongelados-paquete"
     },
     {
-      "id": "16433",
-      "name": "Rollitos crujientes Crispy Rolls de langostino Hacendado ultracongelados",
-      "packaging": "Caja",
-      "category": "Marisco y pescado · Pescado congelado",
-      "price": 2.7,
-      "reference_price": "12.50",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/16433/rollitos-crujientes-crispy-rolls-langostino-hacendado-ultracongelados-caja"
-    },
-    {
       "id": "63238",
       "name": "Aritos de surimi a la romana Hacendado ultracongelados",
       "packaging": "Paquete",
@@ -38563,6 +38533,16 @@
       "reference_price": "21.94",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/63373/torpedos-langostino-hacendado-ultracongelados-paquete"
+    },
+    {
+      "id": "16433",
+      "name": "Rollitos crujientes Crispy Rolls de langostino Hacendado ultracongelados",
+      "packaging": "Caja",
+      "category": "Marisco y pescado · Pescado congelado",
+      "price": 2.7,
+      "reference_price": "12.50",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/16433/rollitos-crujientes-crispy-rolls-langostino-hacendado-ultracongelados-caja"
     },
     {
       "id": "24203",
@@ -38889,8 +38869,8 @@
       "name": "Boquerón limpio sin cabeza",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 3.9,
-      "reference_price": "13.00",
+      "price": 2.55,
+      "reference_price": "8.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87929/boqueron-limpio-sin-cabeza-sin-tripa-bandeja"
     },
@@ -38899,8 +38879,8 @@
       "name": "Boquerón limpio sin espina",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 4.4,
-      "reference_price": "22.00",
+      "price": 3.3,
+      "reference_price": "16.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87930/boqueron-limpio-sin-espina-bandeja"
     },
@@ -38909,8 +38889,8 @@
       "name": "Boquerón sin limpiar",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 3.38,
-      "reference_price": "9.00",
+      "price": 2.25,
+      "reference_price": "6.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/26981/boqueron-sin-limpiar-bandeja"
     },
@@ -38939,8 +38919,8 @@
       "name": "Sardina sin limpiar",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 2.0,
-      "reference_price": "5.00",
+      "price": 2.4,
+      "reference_price": "6.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87916/sardina-sin-limpiar-bandeja"
     },
@@ -38959,8 +38939,8 @@
       "name": "Sardina sin limpiar",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 5.0,
-      "reference_price": "5.00",
+      "price": 6.0,
+      "reference_price": "6.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/17611/sardina-sin-limpiar-bandeja"
     },
@@ -41545,16 +41525,6 @@
       "url": "https://tienda.mercadona.es/product/82380.1/pan-campeon-mundo"
     },
     {
-      "id": "12049.1",
-      "name": "Pan integral trigo 100%",
-      "packaging": null,
-      "category": "Panadería y pastelería · Pan de horno",
-      "price": 1.5,
-      "reference_price": "4.29",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/12049.1/pan-integral-trigo-100"
-    },
-    {
       "id": "15691.1",
       "name": "Hogaza de centeno 50%",
       "packaging": null,
@@ -41613,6 +41583,16 @@
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/17914.1/barra-pan-espiga"
+    },
+    {
+      "id": "18173.1",
+      "name": "Pan integral de trigo 100%",
+      "packaging": null,
+      "category": "Panadería y pastelería · Pan de horno",
+      "price": 1.85,
+      "reference_price": "2.85",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18173.1/pan-integral-trigo-100"
     },
     {
       "id": "9664",
@@ -41825,16 +41805,6 @@
       "url": "https://tienda.mercadona.es/product/82380.2/pan-campeon-mundo-rebanado"
     },
     {
-      "id": "12049.2",
-      "name": "Pan integral de trigo 100% rebanado",
-      "packaging": null,
-      "category": "Panadería y pastelería · Pan de horno",
-      "price": 1.5,
-      "reference_price": "4.29",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/12049.2/pan-integral-trigo-100-rebanado"
-    },
-    {
       "id": "83203.2",
       "name": "3 Barras de pan rebanadas",
       "packaging": null,
@@ -41923,6 +41893,16 @@
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/17914.2/barra-pan-espiga-rebanado"
+    },
+    {
+      "id": "18173.2",
+      "name": "Pan integral de trigo 100% rebanado",
+      "packaging": null,
+      "category": "Panadería y pastelería · Pan de horno",
+      "price": 1.85,
+      "reference_price": "2.85",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18173.2/pan-integral-trigo-100-rebanado"
     },
     {
       "id": "86917.2",
@@ -43905,14 +43885,14 @@
       "url": "https://tienda.mercadona.es/product/13985/masa-fresca-pizza-hacendado"
     },
     {
-      "id": "63477",
+      "id": "18825",
       "name": "Masa fresca pizza de cereales y semillas Hacendado",
       "packaging": null,
       "category": "Pizzas y platos preparados · Pizzas",
       "price": 2.5,
-      "reference_price": "4.81",
+      "reference_price": "4.46",
       "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/63477/masa-fresca-pizza-cereales-semillas-hacendado-pack-2"
+      "url": "https://tienda.mercadona.es/product/18825/masa-fresca-pizza-cereales-semillas-hacendado"
     },
     {
       "id": "35851",
@@ -46479,8 +46459,8 @@
       "name": "Fruta + leche tropical Bifrutas",
       "packaging": null,
       "category": "Zumos · Fruta variada",
-      "price": 2.59,
-      "reference_price": "2.16",
+      "price": 2.65,
+      "reference_price": "2.21",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10126/fruta-leche-tropical-bifrutas-pascual-pack-6"
     },
@@ -46489,8 +46469,8 @@
       "name": "Fruta + leche tropical Bifrutas",
       "packaging": null,
       "category": "Zumos · Fruta variada",
-      "price": 2.59,
-      "reference_price": "2.62",
+      "price": 2.65,
+      "reference_price": "2.68",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10362/fruta-leche-tropical-bifrutas-pascual-pack-3"
     },
