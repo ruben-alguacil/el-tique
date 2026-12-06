@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-05T13:59:57Z",
-  "product_count": 4715,
+  "updated_at": "2026-12-06T14:10:06Z",
+  "product_count": 4712,
   "products": [
     {
       "id": "4241",
@@ -113,16 +113,6 @@
       "reference_price": "9.70",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/4850/aceite-oliva-virgen-extra-picual-casa-juncal-botella"
-    },
-    {
-      "id": "14727",
-      "name": "Aceite de oliva virgen extra Hacendado",
-      "packaging": "Garrafa",
-      "category": "Aceite, especias y salsas · Aceite, vinagre y sal",
-      "price": 17.5,
-      "reference_price": "3.50",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa"
     },
     {
       "id": "16486",
@@ -6915,16 +6905,6 @@
       "url": "https://tienda.mercadona.es/product/17705/barritas-crujientes-crunchy-milk-hacendado-con-relleno-cereales-chocolate-con-leche-paquete"
     },
     {
-      "id": "18240",
-      "name": "Bombones de chocolate con leche Cream Avellana Senzza",
-      "packaging": "Paquete",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 2.2,
-      "reference_price": "16.30",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18240/bombones-chocolate-con-leche-cream-avellana-senzza-paquete"
-    },
-    {
       "id": "12157",
       "name": "Bombones Ferrero Rocher",
       "packaging": "Caja",
@@ -7053,6 +7033,16 @@
       "reference_price": "25.93",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/17947/bombones-pistacho-hacendado-paquete"
+    },
+    {
+      "id": "18240",
+      "name": "Bombones de chocolate con leche Cream Avellana Senzza",
+      "packaging": "Paquete",
+      "category": "Azúcar, caramelos y chocolate · Chocolate",
+      "price": 2.2,
+      "reference_price": "16.30",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18240/bombones-chocolate-con-leche-cream-avellana-senzza-paquete"
     },
     {
       "id": "18787",
@@ -18605,16 +18595,6 @@
       "url": "https://tienda.mercadona.es/product/14301/mix-frutas-fresa-platano-hacendado-congeladas-paquete"
     },
     {
-      "id": "17581",
-      "name": "Patatas troceadas Hacendado ultracongeladas",
-      "packaging": "Paquete",
-      "category": "Congelados · Fruta y verdura",
-      "price": 1.4,
-      "reference_price": "2.33",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/17581/patatas-troceadas-hacendado-ultracongeladas-paquete"
-    },
-    {
       "id": "24562",
       "name": "Verduras & salsa Hacendado ultracongelada",
       "packaging": "Paquete",
@@ -19053,6 +19033,16 @@
       "reference_price": "4.44",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/21537/salteado-rustico-hacendado-ultracongelado-patata-boniato-cebolla-asada-paquete"
+    },
+    {
+      "id": "17581",
+      "name": "Patatas troceadas Hacendado ultracongeladas",
+      "packaging": "Paquete",
+      "category": "Congelados · Fruta y verdura",
+      "price": 1.4,
+      "reference_price": "2.33",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/17581/patatas-troceadas-hacendado-ultracongeladas-paquete"
     },
     {
       "id": "61421",
@@ -24945,16 +24935,6 @@
       "url": "https://tienda.mercadona.es/product/18398/tonico-facial-glicolico-6-acidos-4-facial-clean-renovador-hidratante-tipo-piel-deliplus-bote"
     },
     {
-      "id": "18750",
-      "name": "Mascarilla facial Navideña Cookie Mask Deliplus con extracto de cacao",
-      "packaging": "Paquete",
-      "category": "Cuidado facial y corporal · Cuidado e higiene facial",
-      "price": 2.0,
-      "reference_price": "2.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18750/mascarilla-facial-navidena-cookie-mask-deliplus-con-extracto-cacao-tamano-xs-paquete"
-    },
-    {
       "id": "79407",
       "name": "Discos desmaquillantes Deliplus redondos algodón 100%",
       "packaging": "Paquete",
@@ -27615,16 +27595,6 @@
       "url": "https://tienda.mercadona.es/product/18390/laca-unas-color-queratina-deliplus-159-lavanda"
     },
     {
-      "id": "18391",
-      "name": "Laca de uñas Felin Deliplus 160 burdeos",
-      "packaging": null,
-      "category": "Cuidado facial y corporal · Manicura y pedicura",
-      "price": 3.5,
-      "reference_price": "3.50",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18391/laca-unas-felin-deliplus-160-burdeos"
-    },
-    {
       "id": "18392",
       "name": "Tratamiento para uñas aceite Felin Deliplus 161",
       "packaging": null,
@@ -29469,7 +29439,7 @@
       "name": "Plátano de Canarias IGP",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.47,
+      "price": 0.44,
       "reference_price": "2.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
@@ -29489,7 +29459,7 @@
       "name": "Plátano macho",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.87,
+      "price": 0.84,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3132/platano-macho-pieza"
@@ -29599,7 +29569,7 @@
       "name": "Pera Limonera",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.5,
+      "price": 0.56,
       "reference_price": "2.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza"
@@ -29609,7 +29579,7 @@
       "name": "Manzana roja acidulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.58,
+      "price": 0.6,
       "reference_price": "2.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8175/manzana-roja-acidulce-pieza"
@@ -29629,7 +29599,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.3,
+      "price": 3.28,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29659,7 +29629,7 @@
       "name": "Limón",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.53,
+      "price": 0.5,
       "reference_price": "2.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3210/limon-pieza"
@@ -29749,7 +29719,7 @@
       "name": "Aguacate",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.18,
+      "price": 1.23,
       "reference_price": "5.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza"
@@ -29809,7 +29779,7 @@
       "name": "Mango",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.51,
+      "price": 1.45,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3050/mango-pieza"
@@ -29819,7 +29789,7 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.19,
+      "price": 2.84,
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
@@ -30259,7 +30229,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.84,
+      "price": 0.82,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -30369,7 +30339,7 @@
       "name": "Tomate ensalada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.59,
+      "price": 0.62,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -30459,7 +30429,7 @@
       "name": "Rama de Tomates",
       "packaging": "Granel",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.74,
+      "price": 1.79,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel"
@@ -30469,7 +30439,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.53,
+      "price": 1.6,
       "reference_price": "3.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30559,7 +30529,7 @@
       "name": "Calabacín verde",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.7,
+      "price": 0.68,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -30609,7 +30579,7 @@
       "name": "Coliflor",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.54,
+      "price": 2.5,
       "reference_price": "2.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69220/coliflor-pieza"
@@ -30649,7 +30619,7 @@
       "name": "Col lombarda",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.96,
+      "price": 2.06,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza"
@@ -30799,7 +30769,7 @@
       "name": "Brócoli",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.27,
+      "price": 1.24,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza"
@@ -40955,16 +40925,6 @@
       "url": "https://tienda.mercadona.es/product/17951/volcano-con-crema-coco"
     },
     {
-      "id": "18752",
-      "name": "Hojaldrada de crema La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.25,
-      "reference_price": "5.50",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18752/hojaldrada-crema-muralla"
-    },
-    {
       "id": "85708",
       "name": "Polvorón de almendra La Muralla",
       "packaging": null,
@@ -41103,6 +41063,16 @@
       "reference_price": "5.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/85713/hojaldrada-muralla"
+    },
+    {
+      "id": "18752",
+      "name": "Hojaldrada de crema La Muralla",
+      "packaging": null,
+      "category": "Panadería y pastelería · Bollería envasada",
+      "price": 0.25,
+      "reference_price": "5.50",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18752/hojaldrada-crema-muralla"
     },
     {
       "id": "36013",
