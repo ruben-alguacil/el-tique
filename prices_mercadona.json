@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-07T16:37:58Z",
-  "product_count": 4713,
+  "updated_at": "2026-12-08T16:11:56Z",
+  "product_count": 4705,
   "products": [
     {
       "id": "4241",
@@ -4965,16 +4965,6 @@
       "url": "https://tienda.mercadona.es/product/21584/galletas-saladas-semillas-oregano-hacendado-paquete"
     },
     {
-      "id": "16253",
-      "name": "Snack de lentejas horneado Lentils Hacendado",
-      "packaging": "Paquete",
-      "category": "Aperitivos · Patatas fritas y snacks",
-      "price": 1.25,
-      "reference_price": "12.50",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/16253/snack-horneado-lentils-hacendado-paquete"
-    },
-    {
       "id": "21927",
       "name": "Torreznillos Hacendado cortezas de cerdo fritas ahumadas",
       "packaging": "Paquete",
@@ -6503,16 +6493,6 @@
       "reference_price": "12.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/12562/chocolate-con-leche-extrafino-nestle-tableta"
-    },
-    {
-      "id": "12151",
-      "name": "Chocolate con leche Milka",
-      "packaging": "Tableta",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 1.95,
-      "reference_price": "13.00",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/12151/chocolate-con-leche-milka-tableta"
     },
     {
       "id": "12037",
@@ -9885,16 +9865,6 @@
       "url": "https://tienda.mercadona.es/product/18734/licor-roditas-royal-swan-botella"
     },
     {
-      "id": "13610",
-      "name": "Licor mora sin alcohol Pi.omka",
-      "packaging": "Botella",
-      "category": "Bodega · Licores",
-      "price": 3.0,
-      "reference_price": "4.29",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/13610/licor-mora-sin-alcohol-piomka-botella"
-    },
-    {
       "id": "21889",
       "name": "Cocktail sabor caipirinha coco sin alcohol Pi.omka con zumo de lima",
       "packaging": "Botellín",
@@ -10123,16 +10093,6 @@
       "reference_price": "0.87",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/11564/tinto-verano-cason-historico-botella"
-    },
-    {
-      "id": "66739",
-      "name": "Tinto de verano sabor limón Casón Histórico",
-      "packaging": null,
-      "category": "Bodega · Tinto de verano y sangría",
-      "price": 3.3,
-      "reference_price": "1.67",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/66739/tinto-verano-sabor-limon-cason-historico-pack-6"
     },
     {
       "id": "66738",
@@ -17293,16 +17253,6 @@
       "reference_price": "22.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/4883/queso-curado-mezcla-con-trufa-hacendado-pieza"
-    },
-    {
-      "id": "11561",
-      "name": "Queso viejo de oveja Hacendado",
-      "packaging": "Pieza",
-      "category": "Charcutería y quesos · Queso curado, semicurado y tierno",
-      "price": 23.0,
-      "reference_price": "8.21",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/11561/queso-viejo-oveja-hacendado-pieza"
     },
     {
       "id": "11682",
@@ -29589,7 +29539,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.28,
+      "price": 3.3,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29599,7 +29549,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 5.57,
+      "price": 5.74,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29619,7 +29569,7 @@
       "name": "Limón",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.5,
+      "price": 0.53,
       "reference_price": "2.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3210/limon-pieza"
@@ -29739,7 +29689,7 @@
       "name": "Piña",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.67,
+      "price": 3.72,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3076/pina-pieza"
@@ -29779,7 +29729,7 @@
       "name": "Mango",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.45,
+      "price": 1.51,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3050/mango-pieza"
@@ -29859,7 +29809,7 @@
       "name": "Kaki",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.6,
+      "price": 0.58,
       "reference_price": "2.15",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3914/caqui-persimon-pieza"
@@ -30229,7 +30179,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.82,
+      "price": 0.79,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -30249,7 +30199,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.11,
+      "price": 2.21,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30429,7 +30379,7 @@
       "name": "Rama de Tomates",
       "packaging": "Granel",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.79,
+      "price": 1.82,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel"
@@ -30439,7 +30389,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.6,
+      "price": 1.73,
       "reference_price": "3.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30469,7 +30419,7 @@
       "name": "Pepino",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.33,
+      "price": 0.35,
       "reference_price": "1.85",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69584/pepino-pieza"
@@ -30519,7 +30469,7 @@
       "name": "Pimiento rojo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.99,
+      "price": 0.96,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
@@ -30529,7 +30479,7 @@
       "name": "Calabacín verde",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.68,
+      "price": 0.7,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -30539,7 +30489,7 @@
       "name": "Pimiento verde freír",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.3,
+      "price": 0.28,
       "reference_price": "2.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69320/pimiento-verde-freir-pieza"
@@ -30549,7 +30499,7 @@
       "name": "Calabacín blanco",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.73,
+      "price": 0.75,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69339/calabacin-blanco-pieza"
@@ -30769,7 +30719,7 @@
       "name": "Brócoli",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.24,
+      "price": 1.22,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza"
@@ -36845,16 +36795,6 @@
       "url": "https://tienda.mercadona.es/product/22804/balsamo-reparador-labios-deliplus-con-aloe-vera-vitamina"
     },
     {
-      "id": "17940",
-      "name": "Set de labios Felin Deliplus",
-      "packaging": "Caja",
-      "category": "Maquillaje · Labios",
-      "price": 9.0,
-      "reference_price": "9.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/17940/set-labios-felin-deliplus-caja"
-    },
-    {
       "id": "35539",
       "name": "Perfilador de labios Long Lasting Deliplus 01 rosa nude",
       "packaging": null,
@@ -37105,16 +37045,6 @@
       "url": "https://tienda.mercadona.es/product/18239/kit-makeup-rainbow-deliplus"
     },
     {
-      "id": "17940",
-      "name": "Set de labios Felin Deliplus",
-      "packaging": "Caja",
-      "category": "Maquillaje · Labios",
-      "price": 9.0,
-      "reference_price": "9.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/17940/set-labios-felin-deliplus-caja"
-    },
-    {
       "id": "18276",
       "name": "Brillo de labios Volumizer gloss Deliplus 01 transparente con ácido hialurónico",
       "packaging": null,
@@ -37273,16 +37203,6 @@
       "reference_price": "4.50",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18272/pintalabios-mate-deliplus-108-rojo"
-    },
-    {
-      "id": "17940",
-      "name": "Set de labios Felin Deliplus",
-      "packaging": "Caja",
-      "category": "Maquillaje · Labios",
-      "price": 9.0,
-      "reference_price": "9.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/17940/set-labios-felin-deliplus-caja"
     },
     {
       "id": "22621",
