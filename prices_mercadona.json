@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-12T20:23:23Z",
-  "product_count": 4708,
+  "updated_at": "2026-12-13T19:42:54Z",
+  "product_count": 4705,
   "products": [
     {
       "id": "4241",
@@ -6655,16 +6655,6 @@
       "url": "https://tienda.mercadona.es/product/9891/chocolate-blanco-fussion-hacendado-relleno-crema-galleta-cacao-tableta"
     },
     {
-      "id": "18035",
-      "name": "Surtido bombones de chocolate con leche Navidad Hacendado",
-      "packaging": "Malla",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 1.25,
-      "reference_price": "13.89",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18035/surtido-bombones-chocolate-con-leche-navidad-hacendado-malla"
-    },
-    {
       "id": "18766",
       "name": "Avellanas bañadas de chocolate blanco con azúcar caramelizado Hacendado",
       "packaging": "Paquete",
@@ -6895,6 +6885,16 @@
       "url": "https://tienda.mercadona.es/product/17705/barritas-crujientes-crunchy-milk-hacendado-con-relleno-cereales-chocolate-con-leche-paquete"
     },
     {
+      "id": "18035",
+      "name": "Surtido bombones de chocolate con leche Navidad Hacendado",
+      "packaging": "Malla",
+      "category": "Azúcar, caramelos y chocolate · Chocolate",
+      "price": 1.25,
+      "reference_price": "13.89",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18035/surtido-bombones-chocolate-con-leche-navidad-hacendado-malla"
+    },
+    {
       "id": "12157",
       "name": "Bombones Ferrero Rocher",
       "packaging": "Caja",
@@ -7115,16 +7115,6 @@
       "url": "https://tienda.mercadona.es/product/16883/crema-cacahuete-100-hacendado-tarro"
     },
     {
-      "id": "18334",
-      "name": "Golosinas rellenas bolas de Navidad Trolli Jingle Balls",
-      "packaging": "Paquete",
-      "category": "Azúcar, caramelos y chocolate · Golosinas",
-      "price": 1.9,
-      "reference_price": "12.67",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18334/golosinas-rellenas-bolas-navidad-trolli-jingle-balls-paquete"
-    },
-    {
       "id": "18243",
       "name": "Golosinas nubes bañadas al cacao Choc Mallows Hacendado",
       "packaging": "Paquete",
@@ -7343,6 +7333,16 @@
       "reference_price": "10.59",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/17719/golosinas-jelly-beans-acidas-hacendado-paquete"
+    },
+    {
+      "id": "18334",
+      "name": "Golosinas rellenas bolas de Navidad Trolli Jingle Balls",
+      "packaging": "Paquete",
+      "category": "Azúcar, caramelos y chocolate · Golosinas",
+      "price": 1.9,
+      "reference_price": "12.67",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18334/golosinas-rellenas-bolas-navidad-trolli-jingle-balls-paquete"
     },
     {
       "id": "86755",
@@ -10103,16 +10103,6 @@
       "reference_price": "0.87",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/11564/tinto-verano-cason-historico-botella"
-    },
-    {
-      "id": "66739",
-      "name": "Tinto de verano sabor limón Casón Histórico",
-      "packaging": null,
-      "category": "Bodega · Tinto de verano y sangría",
-      "price": 3.3,
-      "reference_price": "1.67",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/66739/tinto-verano-sabor-limon-cason-historico-pack-6"
     },
     {
       "id": "66738",
@@ -17273,16 +17263,6 @@
       "reference_price": "22.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/4883/queso-curado-mezcla-con-trufa-hacendado-pieza"
-    },
-    {
-      "id": "11561",
-      "name": "Queso viejo de oveja Hacendado",
-      "packaging": "Pieza",
-      "category": "Charcutería y quesos · Queso curado, semicurado y tierno",
-      "price": 23.0,
-      "reference_price": "8.21",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/11561/queso-viejo-oveja-hacendado-pieza"
     },
     {
       "id": "11682",
@@ -27173,16 +27153,6 @@
       "reference_price": "0.07",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/14318/compresa-sin-alas-normal-deliplus-paquete"
-    },
-    {
-      "id": "86353",
-      "name": "Compresa super Evax Cottonlike con alas",
-      "packaging": "Paquete",
-      "category": "Cuidado facial y corporal · Higiene íntima",
-      "price": 3.85,
-      "reference_price": "0.16",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/86353/compresa-con-alas-super-evax-cotton-like-fresh-paquete"
     },
     {
       "id": "16293",
