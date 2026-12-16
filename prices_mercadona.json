@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-14T21:57:41Z",
-  "product_count": 4710,
+  "updated_at": "2026-12-16T00:54:54Z",
+  "product_count": 4706,
   "products": [
     {
       "id": "4241",
@@ -1609,8 +1609,8 @@
       "name": "Agua mineral grande Lanjarón",
       "packaging": null,
       "category": "Agua y refrescos · Agua",
-      "price": 4.72,
-      "reference_price": "0.52",
+      "price": 4.32,
+      "reference_price": "0.48",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27291/agua-mineral-grande-lanjaron-mineralizacion-debil-pack-6"
     },
@@ -6545,16 +6545,6 @@
       "url": "https://tienda.mercadona.es/product/12946/chocolate-extrafino-con-leche-hacendado-0-azucares-anadidos-tableta"
     },
     {
-      "id": "12016",
-      "name": "Chocolate con leche Milka galleta",
-      "packaging": "Tableta",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 3.95,
-      "reference_price": "13.17",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/12016/chocolate-con-leche-milka-galleta-tableta"
-    },
-    {
       "id": "32227",
       "name": "Fideos de chocolate Hacendado",
       "packaging": "Paquete",
@@ -8599,8 +8589,8 @@
       "name": "Cerveza Clásica Steinburg",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza",
-      "price": 3.6,
-      "reference_price": "0.91",
+      "price": 3.72,
+      "reference_price": "0.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66462/cerveza-clasica-steinburg-pack-12"
     },
@@ -8609,8 +8599,8 @@
       "name": "Cerveza Clásica Steinburg",
       "packaging": "Lata",
       "category": "Bodega · Cerveza",
-      "price": 0.3,
-      "reference_price": "0.91",
+      "price": 0.31,
+      "reference_price": "0.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66463/cerveza-clasica-steinburg-lata"
     },
@@ -8619,8 +8609,8 @@
       "name": "Cerveza Heineken",
       "packaging": "Pack-8",
       "category": "Bodega · Cerveza",
-      "price": 7.36,
-      "reference_price": "2.79",
+      "price": 5.68,
+      "reference_price": "2.15",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27679/cerveza-heineken-pack-8"
     },
@@ -8629,8 +8619,8 @@
       "name": "Cerveza Heineken",
       "packaging": "Lata",
       "category": "Bodega · Cerveza",
-      "price": 0.92,
-      "reference_price": "2.79",
+      "price": 0.74,
+      "reference_price": "2.24",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/27100/cerveza-heineken-lata"
     },
@@ -8659,8 +8649,8 @@
       "name": "Cerveza clásica Mahou",
       "packaging": null,
       "category": "Bodega · Cerveza",
-      "price": 7.2,
-      "reference_price": "1.82",
+      "price": 9.72,
+      "reference_price": "2.45",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66027/cerveza-clasica-mahou-pack-12"
     },
@@ -8739,8 +8729,8 @@
       "name": "Cerveza especial Steinburg",
       "packaging": null,
       "category": "Bodega · Cerveza",
-      "price": 4.2,
-      "reference_price": "1.06",
+      "price": 4.32,
+      "reference_price": "1.09",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/12033/cerveza-especial-steinburg"
     },
@@ -8749,8 +8739,8 @@
       "name": "Cerveza especial Steinburg",
       "packaging": "Lata",
       "category": "Bodega · Cerveza",
-      "price": 0.35,
-      "reference_price": "1.06",
+      "price": 0.36,
+      "reference_price": "1.09",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/12036/cerveza-especial-steinburg-lata"
     },
@@ -8939,8 +8929,8 @@
       "name": "Cerveza clásica Mahou",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza",
-      "price": 7.68,
-      "reference_price": "2.56",
+      "price": 5.4,
+      "reference_price": "1.80",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66344/cerveza-clasica-mahou-pack-12"
     },
@@ -9039,8 +9029,8 @@
       "name": "Cerveza especial Estrella Galicia",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza",
-      "price": 8.16,
-      "reference_price": "2.72",
+      "price": 7.32,
+      "reference_price": "2.44",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66587/cerveza-especial-estrella-galicia-pack-12"
     },
@@ -9179,8 +9169,8 @@
       "name": "Cerveza Shandy Steinburg sabor limón",
       "packaging": null,
       "category": "Bodega · Cerveza",
-      "price": 4.32,
-      "reference_price": "1.09",
+      "price": 4.44,
+      "reference_price": "1.12",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66770/cerveza-shandy-sabor-limon-steinburg-pack-12"
     },
@@ -9189,8 +9179,8 @@
       "name": "Cerveza Shandy Steinburg sabor limón",
       "packaging": "Lata",
       "category": "Bodega · Cerveza",
-      "price": 0.36,
-      "reference_price": "1.09",
+      "price": 0.37,
+      "reference_price": "1.12",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66771/cerveza-shandy-sabor-limon-steinburg-lata"
     },
@@ -9339,8 +9329,8 @@
       "name": "Cerveza sin alcohol Mahou",
       "packaging": "Pack-12",
       "category": "Bodega · Cerveza sin alcohol",
-      "price": 6.96,
-      "reference_price": "1.76",
+      "price": 7.56,
+      "reference_price": "1.91",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66560/cerveza-sin-alcohol-mahou-pack-12"
     },
@@ -9379,8 +9369,8 @@
       "name": "Cerveza sin gluten 0,0% sin alcohol tostada Mahou",
       "packaging": null,
       "category": "Bodega · Cerveza sin alcohol",
-      "price": 6.48,
-      "reference_price": "2.45",
+      "price": 5.84,
+      "reference_price": "2.21",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/11620/cerveza-sin-gluten-mahou-00-sin-alcohol-tostada"
     },
@@ -9419,8 +9409,8 @@
       "name": "Cerveza 0,0% sin alcohol rubia Mahou",
       "packaging": null,
       "category": "Bodega · Cerveza sin alcohol",
-      "price": 5.52,
-      "reference_price": "2.09",
+      "price": 6.0,
+      "reference_price": "2.27",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/17629/cerveza-sin-gluten-00-sin-alcohol-rubia-mahou"
     },
@@ -9719,8 +9709,8 @@
       "name": "Licor crema Royal Swan",
       "packaging": "Botella",
       "category": "Bodega · Licores",
-      "price": 5.85,
-      "reference_price": "8.36",
+      "price": 5.45,
+      "reference_price": "7.79",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/28571/licor-crema-irlandesa-royal-swan-botella"
     },
@@ -9739,8 +9729,8 @@
       "name": "Licor crema Puente Pazos",
       "packaging": "Botella",
       "category": "Bodega · Licores",
-      "price": 6.25,
-      "reference_price": "8.93",
+      "price": 5.9,
+      "reference_price": "8.43",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/28506/licor-crema-puente-pazos-botella"
     },
@@ -10095,16 +10085,6 @@
       "url": "https://tienda.mercadona.es/product/11564/tinto-verano-cason-historico-botella"
     },
     {
-      "id": "66738",
-      "name": "Tinto de verano limón Casón Histórico",
-      "packaging": "Lata",
-      "category": "Bodega · Tinto de verano y sangría",
-      "price": 0.55,
-      "reference_price": "1.67",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/66738/tinto-verano-sabor-limon-cason-historico-lata"
-    },
-    {
       "id": "28059",
       "name": "Tinto de verano limón La Casera",
       "packaging": null,
@@ -10445,6 +10425,16 @@
       "url": "https://tienda.mercadona.es/product/24532/frizzante-blanco-dulce-sin-alcohol-piccolo-giovanni-botella"
     },
     {
+      "id": "21751",
+      "name": "Vino rosado Semiluna DO Navarra",
+      "packaging": "Botella",
+      "category": "Bodega · Vino rosado",
+      "price": 2.4,
+      "reference_price": "3.20",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/21751/vino-rosado-semiluna-do-navarra-botella"
+    },
+    {
       "id": "37153",
       "name": "Vino rosado tempranillo syrah Fidencio DO La Mancha",
       "packaging": "Botella",
@@ -10593,6 +10583,16 @@
       "reference_price": "6.47",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/19849/vino-tinto-do-rioja-pieza-rey-crianza-botella"
+    },
+    {
+      "id": "19056",
+      "name": "Vino tinto tempranillo Incunable DO Rioja",
+      "packaging": "Botella",
+      "category": "Bodega · Vino tinto",
+      "price": 6.5,
+      "reference_price": "8.67",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/19056/vino-tinto-tempranillo-incunable-do-rioja-botella"
     },
     {
       "id": "37134",
@@ -14109,8 +14109,8 @@
       "name": "Cereales copos de trigo integral y arroz Special K Classic",
       "packaging": "Caja",
       "category": "Cereales y galletas · Cereales",
-      "price": 2.4,
-      "reference_price": "5.33",
+      "price": 3.25,
+      "reference_price": "7.22",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/35707/cereales-copos-trigo-integral-arroz-special-k-classic-kelloggs-caja"
     },
@@ -16405,16 +16405,6 @@
       "url": "https://tienda.mercadona.es/product/58166/cana-lomo-cebo-iberico-hacienda-iberico-pieza"
     },
     {
-      "id": "5840",
-      "name": "Presa de bellota ibérica La Hacienda del Ibérico",
-      "packaging": "Pieza",
-      "category": "Charcutería y quesos · Embutido curado",
-      "price": 29.4,
-      "reference_price": "60.00",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/5840/presa-bellota-iberica-hacienda-iberico-pieza"
-    },
-    {
       "id": "18749",
       "name": "Bresaola black angus Beretta",
       "packaging": "Paquete",
@@ -16723,16 +16713,6 @@
       "reference_price": "56.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58323/jamon-bellota-iberico-100-campo-extremadura-pieza"
-    },
-    {
-      "id": "21536",
-      "name": "Jamón de bellota ibérico 100% La Hacienda del ibérico",
-      "packaging": "Pieza",
-      "category": "Charcutería y quesos · Jamón serrano",
-      "price": 275.0,
-      "reference_price": "39.29",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/21536/jamon-bellota-iberico-100-hacienda-iberico-pieza"
     },
     {
       "id": "58286",
@@ -22065,16 +22045,6 @@
       "url": "https://tienda.mercadona.es/product/7024/caldo-pollo-casero-gallina-blanca-brick"
     },
     {
-      "id": "7325",
-      "name": "Caldo de pescado Hacendado",
-      "packaging": "Brik",
-      "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 0.95,
-      "reference_price": "0.95",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/7325/caldo-pescado-hacendado-brick"
-    },
-    {
       "id": "18480",
       "name": "Caldo de verduras casero Gallina blanca",
       "packaging": "Brik",
@@ -22083,16 +22053,6 @@
       "reference_price": "1.80",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/18480/caldo-verduras-casero-gallina-blanca-brik"
-    },
-    {
-      "id": "7031",
-      "name": "Caldo de pollo Hacendado bajo en sal",
-      "packaging": "Brik",
-      "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 1.2,
-      "reference_price": "1.20",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/7031/caldo-pollo-hacendado-bajo-sal-brick"
     },
     {
       "id": "22081",
@@ -26669,8 +26629,8 @@
       "name": "Dentífrico infantil + 2 años Deliplus",
       "packaging": "Tubo",
       "category": "Cuidado facial y corporal · Higiene bucal",
-      "price": 0.95,
-      "reference_price": "12.67",
+      "price": 1.0,
+      "reference_price": "13.33",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/46997/dentifrico-infantil-2-anos-deliplus-sabor-fresa-tubo"
     },
@@ -26679,8 +26639,8 @@
       "name": "Dentífrico infantil +6 años Deliplus menta suave",
       "packaging": "Tubo",
       "category": "Cuidado facial y corporal · Higiene bucal",
-      "price": 0.95,
-      "reference_price": "12.67",
+      "price": 1.0,
+      "reference_price": "13.33",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/23674/dentifrico-infantil-6-anos-deliplus-menta-suave-tubo"
     },
@@ -26689,8 +26649,8 @@
       "name": "Dentífrico Kids +6 años Deliplus sabor cereza",
       "packaging": "Tubo",
       "category": "Cuidado facial y corporal · Higiene bucal",
-      "price": 0.95,
-      "reference_price": "12.67",
+      "price": 1.0,
+      "reference_price": "13.33",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/17607/dentifrico-kids-6-anos-deliplus-sabor-cereza-tubo"
     },
@@ -26919,8 +26879,8 @@
       "name": "Enjuague bucal Blanqueador Bicarbonato Deliplus zero alcohol",
       "packaging": "Botella",
       "category": "Cuidado facial y corporal · Higiene bucal",
-      "price": 1.4,
-      "reference_price": "2.80",
+      "price": 1.5,
+      "reference_price": "3.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/52524/enjuague-bucal-blanqueador-bicarbonato-deliplus-zero-alcohol-botella"
     },
@@ -29439,7 +29399,7 @@
       "name": "Plátano macho",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.78,
+      "price": 0.81,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3132/platano-macho-pieza"
@@ -29549,7 +29509,7 @@
       "name": "Pera Limonera",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.64,
+      "price": 0.7,
       "reference_price": "2.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza"
@@ -29559,7 +29519,7 @@
       "name": "Manzana roja acidulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.65,
+      "price": 0.62,
       "reference_price": "2.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8175/manzana-roja-acidulce-pieza"
@@ -29579,7 +29539,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.83,
+      "price": 3.62,
       "reference_price": "2.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29589,7 +29549,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 6.12,
+      "price": 5.89,
       "reference_price": "1.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29779,7 +29739,7 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.38,
+      "price": 3.23,
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
@@ -30209,7 +30169,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.79,
+      "price": 0.82,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -30229,7 +30189,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.64,
+      "price": 2.57,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30319,7 +30279,7 @@
       "name": "Tomate ensalada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.62,
+      "price": 0.65,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -30359,8 +30319,8 @@
       "name": "Tomates cherry pera kumato",
       "packaging": "Bandeja",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.0,
-      "reference_price": "3.33",
+      "price": 1.7,
+      "reference_price": "5.67",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69930/tomates-cherry-pera-kumato-bandeja"
     },
@@ -30499,7 +30459,7 @@
       "name": "Pimiento rojo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.64,
+      "price": 0.67,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69310/pimiento-rojo-pieza"
@@ -30509,7 +30469,7 @@
       "name": "Calabacín verde",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.67,
+      "price": 0.68,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -30529,7 +30489,7 @@
       "name": "Calabacín blanco",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.75,
+      "price": 0.77,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69339/calabacin-blanco-pieza"
@@ -30559,7 +30519,7 @@
       "name": "Coliflor",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.99,
+      "price": 2.97,
       "reference_price": "2.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69220/coliflor-pieza"
@@ -30599,7 +30559,7 @@
       "name": "Col lombarda",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.88,
+      "price": 1.94,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza"
@@ -34997,7 +34957,7 @@
     {
       "id": "35894",
       "name": "Recipiente hermético de plástico rectangular 1L Bosque Verde",
-      "packaging": "Paquete",
+      "packaging": null,
       "category": "Limpieza y hogar · Menaje y conservación de alimentos",
       "price": 3.0,
       "reference_price": "3.00",
@@ -35007,7 +34967,7 @@
     {
       "id": "60517",
       "name": "Recipiente hermético de plástico rectangular 3L Bosque Verde",
-      "packaging": "Paquete",
+      "packaging": null,
       "category": "Limpieza y hogar · Menaje y conservación de alimentos",
       "price": 4.7,
       "reference_price": "4.70",
@@ -37595,16 +37555,6 @@
       "url": "https://tienda.mercadona.es/product/67722/perfilador-cejas-micro-deliplus-02-oscuro-con-cepillo"
     },
     {
-      "id": "21930",
-      "name": "Máscara de cejas Fixing Gel Deliplus transparente",
-      "packaging": null,
-      "category": "Maquillaje · Ojos",
-      "price": 4.25,
-      "reference_price": "4.25",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/21930/mascara-cejas-fixing-gel-deliplus-transparente"
-    },
-    {
       "id": "21931",
       "name": "Máscara de cejas Deliplus 01 marrón claro",
       "packaging": null,
@@ -37643,6 +37593,16 @@
       "reference_price": "9.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/17939/set-ojos-felin-deliplus-caja"
+    },
+    {
+      "id": "18496",
+      "name": "Set de ojos Smokey Deliplus",
+      "packaging": "Caja",
+      "category": "Maquillaje · Ojos",
+      "price": 7.0,
+      "reference_price": "7.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/18496/set-ojos-smokey-deliplus-caja"
     },
     {
       "id": "21501",
@@ -37763,6 +37723,16 @@
       "reference_price": "9.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/17939/set-ojos-felin-deliplus-caja"
+    },
+    {
+      "id": "18496",
+      "name": "Set de ojos Smokey Deliplus",
+      "packaging": "Caja",
+      "category": "Maquillaje · Ojos",
+      "price": 7.0,
+      "reference_price": "7.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/18496/set-ojos-smokey-deliplus-caja"
     },
     {
       "id": "12196",
@@ -40933,16 +40903,6 @@
       "reference_price": "5.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/85705/mantecado-coco-muralla"
-    },
-    {
-      "id": "85733",
-      "name": "Mantecado de canela La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.22,
-      "reference_price": "5.50",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85733/mantecado-canela-muralla"
     },
     {
       "id": "85780",
@@ -44839,8 +44799,8 @@
       "name": "Ensaladilla Delicias del mar Hacendado",
       "packaging": "Tarrina",
       "category": "Pizzas y platos preparados · Platos preparados fríos",
-      "price": 1.7,
-      "reference_price": "6.80",
+      "price": 1.6,
+      "reference_price": "6.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/80782/ensaladilla-cangrejo-hacendado-tarrina"
     },
@@ -44849,8 +44809,8 @@
       "name": "Ensaladilla rusa Hacendado",
       "packaging": "Tarrina",
       "category": "Pizzas y platos preparados · Platos preparados fríos",
-      "price": 2.9,
-      "reference_price": "5.80",
+      "price": 2.8,
+      "reference_price": "5.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/80795/ensaladilla-rusa-hacendado-tarrina"
     },
@@ -44859,8 +44819,8 @@
       "name": "Ensaladilla rusa Hacendado",
       "packaging": "Tarrina",
       "category": "Pizzas y platos preparados · Platos preparados fríos",
-      "price": 1.7,
-      "reference_price": "6.80",
+      "price": 1.6,
+      "reference_price": "6.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/80784/ensaladilla-rusa-hacendado-tarrina"
     },
@@ -45619,8 +45579,8 @@
       "name": "Postre de soja sabor mango Alpro sin azúcares añadidos",
       "packaging": "Bote",
       "category": "Postres y yogures · Postres de soja",
-      "price": 2.6,
-      "reference_price": "6.50",
+      "price": 2.7,
+      "reference_price": "6.75",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/21369/postre-soja-sabor-mango-alpro-sin-azucares-anadidos-bote"
     },
@@ -45639,8 +45599,8 @@
       "name": "Postre de coco natural Alpro sin azúcares añadidos",
       "packaging": "Bote",
       "category": "Postres y yogures · Postres de soja",
-      "price": 2.6,
-      "reference_price": "7.43",
+      "price": 2.7,
+      "reference_price": "7.71",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/22981/postre-coco-natural-alpro-bote"
     },
