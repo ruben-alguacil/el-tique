@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-17T11:26:46Z",
-  "product_count": 4710,
+  "updated_at": "2026-12-18T10:56:42Z",
+  "product_count": 4724,
   "products": [
     {
       "id": "4241",
@@ -2499,8 +2499,8 @@
       "name": "Refresco Coca-Cola zero azúcar zero cafeína",
       "packaging": null,
       "category": "Agua y refrescos · Refresco de cola",
-      "price": 10.8,
-      "reference_price": "2.73",
+      "price": 11.64,
+      "reference_price": "2.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/26997/refresco-coca-cola-zero-zero-pack-12"
     },
@@ -2609,8 +2609,8 @@
       "name": "Refresco Coca-Cola zero azúcar zero cafeína",
       "packaging": null,
       "category": "Agua y refrescos · Refresco de cola",
-      "price": 10.8,
-      "reference_price": "2.73",
+      "price": 11.64,
+      "reference_price": "2.94",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/26997/refresco-coca-cola-zero-zero-pack-12"
     },
@@ -8305,6 +8305,16 @@
       "url": "https://tienda.mercadona.es/product/79006/solucion-fisiologica-salina-09-deliplus-caja"
     },
     {
+      "id": "78132",
+      "name": "Gasas para bebé no tejidas Deliplus",
+      "packaging": "Paquete",
+      "category": "Bebé · Higiene y cuidado",
+      "price": 1.97,
+      "reference_price": "0.02",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/78132/gasas-bebe-tejidas-deliplus-limpieza-ojos-cara-paquete"
+    },
+    {
       "id": "47489",
       "name": "Esponja anatómica para bebés Deliplus",
       "packaging": "Paquete",
@@ -10605,6 +10615,16 @@
       "url": "https://tienda.mercadona.es/product/19849/vino-tinto-do-rioja-pieza-rey-crianza-botella"
     },
     {
+      "id": "19076",
+      "name": "Vino tinto crianza Pata Negra DO Valdepeñas",
+      "packaging": "Botella",
+      "category": "Bodega · Vino tinto",
+      "price": 1.95,
+      "reference_price": "2.60",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/19076/vino-tinto-crianza-pata-negra-do-valdepenas-botella"
+    },
+    {
       "id": "37134",
       "name": "Vino tinto crianza Viña Albali DO Valdepeñas",
       "packaging": "Botella",
@@ -12075,6 +12095,26 @@
       "url": "https://tienda.mercadona.es/product/2796/codornices-bandeja"
     },
     {
+      "id": "3665",
+      "name": "Pierna de pavo",
+      "packaging": "Paquete",
+      "category": "Carne · Aves y pollo",
+      "price": 5.72,
+      "reference_price": "6.35",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/3665/pierna-pavo-paquete"
+    },
+    {
+      "id": "3674",
+      "name": "Pavita marinada",
+      "packaging": "Pieza",
+      "category": "Carne · Aves y pollo",
+      "price": 26.46,
+      "reference_price": "7.15",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/3674/pavita-marinada-pieza"
+    },
+    {
       "id": "14031",
       "name": "Filetes pechuga de pavo marinados extra tiernos",
       "packaging": "Bandeja",
@@ -12905,6 +12945,26 @@
       "url": "https://tienda.mercadona.es/product/4900/chuletas-aguja-cerdo-bandeja"
     },
     {
+      "id": "4348",
+      "name": "Rellenito de cerdo con huevo, queso y bacon",
+      "packaging": "Pieza",
+      "category": "Carne · Cerdo",
+      "price": 12.36,
+      "reference_price": "10.30",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/4348/rellenito-cerdo-con-huevo-queso-bacon-pieza"
+    },
+    {
+      "id": "4351",
+      "name": "Solomillo de cerdo marinado con romero",
+      "packaging": "Pieza",
+      "category": "Carne · Cerdo",
+      "price": 7.41,
+      "reference_price": "9.50",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/4351/solomillo-cerdo-marinado-con-romero-pieza"
+    },
+    {
       "id": "4570",
       "name": "Solomillo de cerdo",
       "packaging": "Paquete",
@@ -12983,6 +13043,16 @@
       "reference_price": "4.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/4590/lomo-cerdo-trozo-pieza"
+    },
+    {
+      "id": "4591",
+      "name": "Lomo de cerdo trozo",
+      "packaging": "Pieza",
+      "category": "Carne · Cerdo",
+      "price": 7.88,
+      "reference_price": "4.50",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/4591/lomo-cerdo-trozo-pieza"
     },
     {
       "id": "3554",
@@ -13529,8 +13599,8 @@
       "name": "Carpaccio de vacuno",
       "packaging": "Bandeja",
       "category": "Carne · Vacuno",
-      "price": 4.1,
-      "reference_price": "37.27",
+      "price": 3.95,
+      "reference_price": "35.91",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/2632/carpaccio-vacuno-bandeja"
     },
@@ -13553,6 +13623,26 @@
       "reference_price": "18.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/21641/filetes-vacuno-anojo-empanar-bandeja"
+    },
+    {
+      "id": "3555",
+      "name": "Rellenito de vacuno con pasas y piñones",
+      "packaging": "Paquete",
+      "category": "Carne · Vacuno",
+      "price": 10.06,
+      "reference_price": "12.90",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/3555/rellenito-vacuno-con-pasas-pinones-paquete"
+    },
+    {
+      "id": "4313",
+      "name": "Pieza de vacuno añojo para asar horno",
+      "packaging": "Pieza",
+      "category": "Carne · Vacuno",
+      "price": 24.32,
+      "reference_price": "19.00",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/4313/pieza-vacuno-anojo-asar-horno-pieza"
     },
     {
       "id": "13741",
@@ -16019,8 +16109,8 @@
       "name": "Salchichón ibérico extra La Hacienda del ibérico lonchas",
       "packaging": "Pack-4",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 2.3,
-      "reference_price": "18.40",
+      "price": 1.95,
+      "reference_price": "15.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/60698/salchichon-iberico-extra-hacienda-iberico-lonchas-pack-4"
     },
@@ -16069,8 +16159,8 @@
       "name": "Mini salchichón ibérico extra La Hacienda del ibérico",
       "packaging": "Pieza",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 2.65,
-      "reference_price": "13.25",
+      "price": 2.2,
+      "reference_price": "11.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58248/mini-salchichon-iberico-extra-hacienda-iberico-pieza"
     },
@@ -16179,8 +16269,8 @@
       "name": "Chorizo ibérico extra La Hacienda del ibérico lonchas",
       "packaging": "Pack-4",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 2.3,
-      "reference_price": "18.40",
+      "price": 1.95,
+      "reference_price": "15.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/60699/chorizo-iberico-extra-hacienda-iberico-lonchas-pack-4"
     },
@@ -16259,8 +16349,8 @@
       "name": "Mini chorizo ibérico extra La Hacienda del ibérico",
       "packaging": "Pieza",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 2.65,
-      "reference_price": "13.25",
+      "price": 2.2,
+      "reference_price": "11.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58247/mini-chorizo-iberico-extra-hacienda-iberico-pieza"
     },
@@ -16379,8 +16469,8 @@
       "name": "Surtido de ibéricos La Hacienda del ibérico lonchas",
       "packaging": "Paquete",
       "category": "Charcutería y quesos · Embutido curado",
-      "price": 6.75,
-      "reference_price": "33.75",
+      "price": 5.95,
+      "reference_price": "29.75",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58230/surtido-ibericos-hacienda-iberico-contiene-jamon-cebo-chorizo-cana-lomo-cebo-salchichon-paquete"
     },
@@ -16619,8 +16709,8 @@
       "name": "Surtido de ibéricos La Hacienda del ibérico lonchas",
       "packaging": "Paquete",
       "category": "Charcutería y quesos · Jamón serrano",
-      "price": 6.75,
-      "reference_price": "33.75",
+      "price": 5.95,
+      "reference_price": "29.75",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58230/surtido-ibericos-hacienda-iberico-contiene-jamon-cebo-chorizo-cana-lomo-cebo-salchichon-paquete"
     },
@@ -16723,6 +16813,16 @@
       "reference_price": "56.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/58323/jamon-bellota-iberico-100-campo-extremadura-pieza"
+    },
+    {
+      "id": "21536",
+      "name": "Jamón de bellota ibérico 100% La Hacienda del ibérico",
+      "packaging": "Pieza",
+      "category": "Charcutería y quesos · Jamón serrano",
+      "price": 275.0,
+      "reference_price": "39.29",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/21536/jamon-bellota-iberico-100-hacienda-iberico-pieza"
     },
     {
       "id": "58286",
@@ -18179,8 +18279,8 @@
       "name": "Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango",
       "packaging": "Bandeja",
       "category": "Charcutería y quesos · Queso untable, fresco y especialidades",
-      "price": 3.75,
-      "reference_price": "17.86",
+      "price": 3.5,
+      "reference_price": "16.67",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/18293/delicias-queso-hacendado-papaya-rellenas-mermelada-pina-rellenas-con-crema-mango-bandeja"
     },
@@ -29499,7 +29599,7 @@
       "name": "Manzana roja dulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.42,
+      "price": 0.4,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8177/manzana-roja-dulce-pieza"
@@ -29519,7 +29619,7 @@
       "name": "Pera Ercolina",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.29,
+      "price": 0.32,
       "reference_price": "2.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3170/pera-ercolina-pieza"
@@ -29539,7 +29639,7 @@
       "name": "Pera Limonera",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.67,
+      "price": 0.7,
       "reference_price": "2.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza"
@@ -29549,7 +29649,7 @@
       "name": "Manzana roja acidulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.65,
+      "price": 0.55,
       "reference_price": "2.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8175/manzana-roja-acidulce-pieza"
@@ -29569,7 +29669,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.55,
+      "price": 3.41,
       "reference_price": "2.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29579,7 +29679,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 5.73,
+      "price": 5.69,
       "reference_price": "1.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29649,7 +29749,7 @@
       "name": "Naranja de mesa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.6,
+      "price": 0.62,
       "reference_price": "1.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3235/naranja-mesa-pieza"
@@ -29673,6 +29773,16 @@
       "reference_price": "0.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3485/naranjas-malla"
+    },
+    {
+      "id": "3897",
+      "name": "Lima",
+      "packaging": "Pieza",
+      "category": "Fruta y verdura · Fruta",
+      "price": 0.34,
+      "reference_price": "4.80",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/3897/lima-pieza"
     },
     {
       "id": "3820",
@@ -29699,7 +29809,7 @@
       "name": "Aguacate",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.4,
+      "price": 1.46,
       "reference_price": "5.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza"
@@ -29719,8 +29829,8 @@
       "name": "Piña",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 4.03,
-      "reference_price": "1.90",
+      "price": 3.39,
+      "reference_price": "1.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3076/pina-pieza"
     },
@@ -29769,7 +29879,7 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 2.99,
+      "price": 2.94,
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
@@ -29819,7 +29929,7 @@
       "name": "Granada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.11,
+      "price": 1.02,
       "reference_price": "3.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3915/granada-pieza"
@@ -30219,7 +30329,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.48,
+      "price": 2.41,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30239,8 +30349,8 @@
       "name": "Cebollas",
       "packaging": "Malla",
       "category": "Fruta y verdura · Verdura",
-      "price": 3.0,
-      "reference_price": "1.50",
+      "price": 2.8,
+      "reference_price": "1.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69079/cebollas-malla"
     },
@@ -30249,8 +30359,8 @@
       "name": "Cebollas",
       "packaging": "Malla",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.5,
-      "reference_price": "1.50",
+      "price": 1.4,
+      "reference_price": "1.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69089/cebollas-malla"
     },
@@ -30259,8 +30369,8 @@
       "name": "Ajos morados",
       "packaging": "Malla",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.85,
-      "reference_price": "7.40",
+      "price": 1.7,
+      "reference_price": "6.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69297/ajos-morados-malla"
     },
@@ -30293,6 +30403,16 @@
       "reference_price": "64.71",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69695/ajo-negro-dientes-pelados-tarrina"
+    },
+    {
+      "id": "69682",
+      "name": "Chalotas",
+      "packaging": "Malla",
+      "category": "Fruta y verdura · Verdura",
+      "price": 1.75,
+      "reference_price": "7.00",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/69682/chalotas-malla"
     },
     {
       "id": "40475",
@@ -30409,7 +30529,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.46,
+      "price": 1.5,
       "reference_price": "3.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30499,7 +30619,7 @@
       "name": "Calabacín verde",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.67,
+      "price": 0.68,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69338/calabacin-verde-pieza"
@@ -30549,7 +30669,7 @@
       "name": "Coliflor",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.93,
+      "price": 2.83,
       "reference_price": "2.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69220/coliflor-pieza"
@@ -30589,7 +30709,7 @@
       "name": "Col lombarda",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.98,
+      "price": 2.06,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza"
@@ -30739,7 +30859,7 @@
       "name": "Brócoli",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.27,
+      "price": 1.3,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza"
@@ -30749,7 +30869,7 @@
       "name": "Berenjena",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.81,
+      "price": 0.84,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza"
@@ -32269,8 +32389,8 @@
       "name": "Mantequilla sin sal añadida Hacendado",
       "packaging": "Pastilla",
       "category": "Huevos, leche y mantequilla · Mantequilla y margarina",
-      "price": 2.05,
-      "reference_price": "8.20",
+      "price": 1.95,
+      "reference_price": "7.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla"
     },
@@ -32289,8 +32409,8 @@
       "name": "Mantequilla con sal Hacendado",
       "packaging": "Pastilla",
       "category": "Huevos, leche y mantequilla · Mantequilla y margarina",
-      "price": 2.05,
-      "reference_price": "8.20",
+      "price": 1.95,
+      "reference_price": "7.80",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/20722/mantequilla-con-sal-hacendado-pastilla"
     },
@@ -35299,8 +35419,8 @@
       "name": "Plato rojo Navidad Bosque Verde",
       "packaging": "Paquete",
       "category": "Limpieza y hogar · Menaje y conservación de alimentos",
-      "price": 2.9,
-      "reference_price": "0.29",
+      "price": 2.8,
+      "reference_price": "0.28",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/22633/plato-rojo-decorado-navidad-bosque-verde-desechable-23-cm-paquete"
     },
@@ -35319,8 +35439,8 @@
       "name": "Plato decoración poinsettia Navidad Bosque Verde",
       "packaging": "Paquete",
       "category": "Limpieza y hogar · Menaje y conservación de alimentos",
-      "price": 2.9,
-      "reference_price": "0.29",
+      "price": 2.8,
+      "reference_price": "0.28",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/22634/plato-decoracion-poinsettia-navidad-bosque-verde-desechable-23-cm-paquete"
     },
@@ -35349,8 +35469,8 @@
       "name": "Vasos decoración Navidad Bosque Verde reutilizables",
       "packaging": "Paquete",
       "category": "Limpieza y hogar · Menaje y conservación de alimentos",
-      "price": 2.4,
-      "reference_price": "0.24",
+      "price": 2.25,
+      "reference_price": "0.23",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/86351/vasos-decoracion-navidad-bosque-verde-reutilizables-paquete"
     },
@@ -35519,8 +35639,8 @@
       "name": "Servilleta papel decoración Navidad Bosque Verde",
       "packaging": "Paquete",
       "category": "Limpieza y hogar · Papel higiénico y celulosa",
-      "price": 2.0,
-      "reference_price": "0.08",
+      "price": 1.85,
+      "reference_price": "0.07",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18133/servilleta-papel-decoracion-navidad-bosque-verde-2-capas-39-x-385-cm-paquete"
     },
@@ -35529,8 +35649,8 @@
       "name": "Servilleta papel color rojo Bosque Verde",
       "packaging": "Paquete",
       "category": "Limpieza y hogar · Papel higiénico y celulosa",
-      "price": 2.0,
-      "reference_price": "0.08",
+      "price": 1.85,
+      "reference_price": "0.07",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18132/servilleta-papel-color-rojo-bosque-verde-2-capas-39-x-385-cm-paquete"
     },
@@ -37585,6 +37705,16 @@
       "url": "https://tienda.mercadona.es/product/67722/perfilador-cejas-micro-deliplus-02-oscuro-con-cepillo"
     },
     {
+      "id": "21930",
+      "name": "Máscara de cejas Fixing Gel Deliplus transparente",
+      "packaging": null,
+      "category": "Maquillaje · Ojos",
+      "price": 4.25,
+      "reference_price": "4.25",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/21930/mascara-cejas-fixing-gel-deliplus-transparente"
+    },
+    {
       "id": "21931",
       "name": "Máscara de cejas Deliplus 01 marrón claro",
       "packaging": null,
@@ -38859,8 +38989,8 @@
       "name": "Sepia Faraónica",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 8.64,
-      "reference_price": "16.95",
+      "price": 8.13,
+      "reference_price": "15.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/26727/sepia-faraonica-con-agua-anadida-bandeja"
     },
@@ -38929,8 +39059,8 @@
       "name": "Boquerón limpio sin cabeza",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 3.0,
-      "reference_price": "10.00",
+      "price": 3.45,
+      "reference_price": "11.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87929/boqueron-limpio-sin-cabeza-sin-tripa-bandeja"
     },
@@ -38939,8 +39069,8 @@
       "name": "Boquerón limpio sin espina",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 3.6,
-      "reference_price": "18.00",
+      "price": 4.0,
+      "reference_price": "20.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87930/boqueron-limpio-sin-espina-bandeja"
     },
@@ -38949,8 +39079,8 @@
       "name": "Boquerón sin limpiar",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 2.63,
-      "reference_price": "7.00",
+      "price": 3.0,
+      "reference_price": "8.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/26981/boqueron-sin-limpiar-bandeja"
     },
@@ -38969,8 +39099,8 @@
       "name": "Medio rodaballo",
       "packaging": "Bandeja",
       "category": "Marisco y pescado · Pescado fresco",
-      "price": 17.28,
-      "reference_price": "24.00",
+      "price": 15.84,
+      "reference_price": "22.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87186/tira-rodaballo-bandeja"
     },
@@ -43325,6 +43455,16 @@
       "url": "https://tienda.mercadona.es/product/20920/almendra-laminada-hacendado-paquete"
     },
     {
+      "id": "16057",
+      "name": "Surtido mini tortillas de patata Listo para Comer",
+      "packaging": null,
+      "category": "Pizzas y platos preparados · Listo para Comer",
+      "price": 18.0,
+      "reference_price": "18.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/16057/surtido-mini-tortillas-patata-listo-comer-contiene-unidad-con-lascas-grana-padano-cecina-con-queso-cabra-sobrasada-con-carrillada-boletus-trufa-racion-4-personas"
+    },
+    {
       "id": "60091",
       "name": "Tortilla de patata con calabacín Listo para Comer",
       "packaging": null,
@@ -44303,6 +44443,16 @@
       "reference_price": "12.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/11511/carne-cerdo-pulled-pork-hacendado-sabor-barbacoa-bandeja"
+    },
+    {
+      "id": "16057",
+      "name": "Surtido mini tortillas de patata Listo para Comer",
+      "packaging": null,
+      "category": "Pizzas y platos preparados · Platos preparados calientes",
+      "price": 18.0,
+      "reference_price": "18.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/16057/surtido-mini-tortillas-patata-listo-comer-contiene-unidad-con-lascas-grana-padano-cecina-con-queso-cabra-sobrasada-con-carrillada-boletus-trufa-racion-4-personas"
     },
     {
       "id": "80895",
@@ -46083,16 +46233,6 @@
       "reference_price": "2.50",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/12753/bebida-lactea-desnatada-sabor-fresa-platano-proteinas-hacendado-0-mg-174-g-proteinas-botella"
-    },
-    {
-      "id": "19985",
-      "name": "Bebida láctea sabor stracciatella +Proteínas 20 g 0% azúcares añadidos",
-      "packaging": "Botella",
-      "category": "Postres y yogures · Yogures líquidos",
-      "price": 1.15,
-      "reference_price": "4.11",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/19985/bebida-lactea-desnatada-sabor-stracciatella-proteinas-hacendado-0-azucares-anadidos-20-g-proteinas-botella"
     },
     {
       "id": "21625",
