@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-20T10:34:17Z",
-  "product_count": 4719,
+  "updated_at": "2026-12-21T12:33:50Z",
+  "product_count": 4712,
   "products": [
     {
       "id": "4241",
@@ -2169,8 +2169,8 @@
       "name": "Bebida energética Red Bull",
       "packaging": null,
       "category": "Agua y refrescos · Isotónico y energético",
-      "price": 10.64,
-      "reference_price": "5.32",
+      "price": 8.0,
+      "reference_price": "4.00",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/24547/bebida-energetica-red-bull"
     },
@@ -3139,8 +3139,8 @@
       "name": "Tónica original Schweppes",
       "packaging": "Botella",
       "category": "Agua y refrescos · Tónica y bitter",
-      "price": 1.6,
-      "reference_price": "1.60",
+      "price": 1.99,
+      "reference_price": "1.99",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/16461/tonica-original-schweppes-botella"
     },
@@ -3463,6 +3463,26 @@
       "reference_price": "1.36",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/18770/naranjada-natural-sin-gas-light-don-simon-botella"
+    },
+    {
+      "id": "18231",
+      "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "packaging": null,
+      "category": "Aperitivos · Aceitunas y encurtidos",
+      "price": 3.0,
+      "reference_price": "4.35",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18231/aceitunas-verdes-rellenas-pimiento-asado-hacendado"
+    },
+    {
+      "id": "18233",
+      "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "packaging": "Bote",
+      "category": "Aperitivos · Aceitunas y encurtidos",
+      "price": 1.0,
+      "reference_price": "4.35",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18233/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote"
     },
     {
       "id": "19029",
@@ -6775,16 +6795,6 @@
       "url": "https://tienda.mercadona.es/product/12362/huevos-chocolate-hacendado-dibujo-con-sorpresa-pack-3"
     },
     {
-      "id": "12421",
-      "name": "Huevo sorpresa de chocolate Hacendado",
-      "packaging": null,
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 1.65,
-      "reference_price": "33.00",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/12421/huevo-chocolate-hacendado-con-sorpresa"
-    },
-    {
       "id": "8978",
       "name": "Barritas de barquillo Hacendado con relleno de avellana cubiertas de chocolate con leche",
       "packaging": "Paquete",
@@ -7105,6 +7115,16 @@
       "url": "https://tienda.mercadona.es/product/18243/golosinas-nubes-banadas-cacao-choc-mallows-hacendado-paquete"
     },
     {
+      "id": "18244",
+      "name": "Golosinas Foam Mix Hacendado",
+      "packaging": "Paquete",
+      "category": "Azúcar, caramelos y chocolate · Golosinas",
+      "price": 1.6,
+      "reference_price": "6.40",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18244/golosinas-foam-mix-hacendado-paquete"
+    },
+    {
       "id": "65077",
       "name": "Golosinas Moras Hacendado",
       "packaging": "Paquete",
@@ -7323,16 +7343,6 @@
       "reference_price": "12.67",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/18334/golosinas-rellenas-bolas-navidad-trolli-jingle-balls-paquete"
-    },
-    {
-      "id": "18244",
-      "name": "Golosinas Foam Mix Hacendado",
-      "packaging": "Paquete",
-      "category": "Azúcar, caramelos y chocolate · Golosinas",
-      "price": 1.6,
-      "reference_price": "6.40",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18244/golosinas-foam-mix-hacendado-paquete"
     },
     {
       "id": "86755",
@@ -9515,16 +9525,6 @@
       "url": "https://tienda.mercadona.es/product/28775/ginebra-london-dry-gin-tanqueray-botella"
     },
     {
-      "id": "23107",
-      "name": "Bebida 0,0% sin alcohol Tanqueray",
-      "packaging": "Botella",
-      "category": "Bodega · Licores",
-      "price": 12.5,
-      "reference_price": "17.86",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/23107/bebida-00-sin-alcohol-tanqueray-botella"
-    },
-    {
       "id": "28848",
       "name": "Ginebra strawberry Gin Glivery",
       "packaging": "Botella",
@@ -10075,16 +10075,6 @@
       "url": "https://tienda.mercadona.es/product/66747/tinto-verano-limon-don-simon-botella"
     },
     {
-      "id": "67818",
-      "name": "Tinto de verano limón Casón Histórico",
-      "packaging": "Botella",
-      "category": "Bodega · Tinto de verano y sangría",
-      "price": 1.15,
-      "reference_price": "0.77",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/67818/tinto-verano-limon-cason-historico-botella"
-    },
-    {
       "id": "11564",
       "name": "Tinto de verano Casón Histórico",
       "packaging": "Botella",
@@ -10093,6 +10083,26 @@
       "reference_price": "0.87",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/11564/tinto-verano-cason-historico-botella"
+    },
+    {
+      "id": "66739",
+      "name": "Tinto de verano sabor limón Casón Histórico",
+      "packaging": null,
+      "category": "Bodega · Tinto de verano y sangría",
+      "price": 3.3,
+      "reference_price": "1.67",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/66739/tinto-verano-sabor-limon-cason-historico-pack-6"
+    },
+    {
+      "id": "66738",
+      "name": "Tinto de verano limón Casón Histórico",
+      "packaging": "Lata",
+      "category": "Bodega · Tinto de verano y sangría",
+      "price": 0.55,
+      "reference_price": "1.67",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/66738/tinto-verano-sabor-limon-cason-historico-lata"
     },
     {
       "id": "28059",
@@ -10399,8 +10409,8 @@
       "name": "Frizzante blanco verdejo DulZ.Ze",
       "packaging": "Botella",
       "category": "Bodega · Vino lambrusco y espumoso",
-      "price": 2.7,
-      "reference_price": "3.60",
+      "price": 2.5,
+      "reference_price": "3.33",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/66332/vino-blanco-espumoso-verdejo-dulzze-frizzante-botella"
     },
@@ -10829,8 +10839,8 @@
       "name": "Cacao soluble ColaCao original",
       "packaging": "Caja",
       "category": "Cacao, café e infusiones · Cacao soluble y chocolate a la taza",
-      "price": 14.95,
-      "reference_price": "6.80",
+      "price": 17.0,
+      "reference_price": "7.73",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/19846/cacao-soluble-colacao-original-caja"
     },
@@ -10909,8 +10919,8 @@
       "name": "Cacao soluble instantáneo Nesquik",
       "packaging": "Caja",
       "category": "Cacao, café e infusiones · Cacao soluble y chocolate a la taza",
-      "price": 12.95,
-      "reference_price": "5.18",
+      "price": 16.15,
+      "reference_price": "6.46",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/21985/cacao-soluble-instantaneo-nesquik-caja"
     },
@@ -10919,8 +10929,8 @@
       "name": "Cacao soluble instantáneo Nesquik",
       "packaging": "Paquete",
       "category": "Cacao, café e infusiones · Cacao soluble y chocolate a la taza",
-      "price": 6.75,
-      "reference_price": "7.50",
+      "price": 5.75,
+      "reference_price": "6.39",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/18235/cacao-soluble-instantaneo-paquete"
     },
@@ -11339,8 +11349,8 @@
       "name": "Café molido Colombia Hacendado",
       "packaging": "Paquete",
       "category": "Cacao, café e infusiones · Café molido y en grano",
-      "price": 3.6,
-      "reference_price": "14.40",
+      "price": 3.5,
+      "reference_price": "14.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/11715/cafe-molido-colombia-hacendado-paquete"
     },
@@ -11359,8 +11369,8 @@
       "name": "Café molido mezcla intensa La Estrella",
       "packaging": "Paquete",
       "category": "Cacao, café e infusiones · Café molido y en grano",
-      "price": 2.8,
-      "reference_price": "11.20",
+      "price": 3.5,
+      "reference_price": "14.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/11793/cafe-molido-mezcla-intensa-estrella-paquete"
     },
@@ -11459,8 +11469,8 @@
       "name": "Café soluble natural Nescafé classic",
       "packaging": "Tarro",
       "category": "Cacao, café e infusiones · Café soluble y otras bebidas",
-      "price": 6.95,
-      "reference_price": "34.75",
+      "price": 7.95,
+      "reference_price": "39.75",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/11136/cafe-soluble-natural-nescafe-classic-tarro"
     },
@@ -11509,8 +11519,8 @@
       "name": "Café soluble descafeinado Nescafé classic",
       "packaging": "Tarro",
       "category": "Cacao, café e infusiones · Café soluble y otras bebidas",
-      "price": 6.95,
-      "reference_price": "34.75",
+      "price": 7.95,
+      "reference_price": "39.75",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/11101/cafe-soluble-descafeinado-nescafe-classic-tarro"
     },
@@ -14386,23 +14396,13 @@
     },
     {
       "id": "20292",
-      "name": "Copos de avena integral con chocolate Hacendado",
+      "name": "Copos de avena integral con chocolate negro 72% Hacendado",
       "packaging": "Paquete",
       "category": "Cereales y galletas · Cereales",
       "price": 1.85,
       "reference_price": "4.63",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/20292/copos-avena-integral-con-chocolate-hacendado-paquete"
-    },
-    {
-      "id": "24563",
-      "name": "Muesli Crunchy Hacendado con legumbres",
-      "packaging": "Paquete",
-      "category": "Cereales y galletas · Cereales",
-      "price": 2.65,
-      "reference_price": "6.63",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/24563/muesli-crunchy-hacendado-con-legumbres-paquete"
     },
     {
       "id": "9350",
@@ -17859,8 +17859,8 @@
       "name": "Queso untar original Philadelphia",
       "packaging": "Tarrina",
       "category": "Charcutería y quesos · Queso untable, fresco y especialidades",
-      "price": 2.9,
-      "reference_price": "10.74",
+      "price": 1.95,
+      "reference_price": "7.22",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/51073/queso-untar-original-philadelphia-tarrina"
     },
@@ -17869,8 +17869,8 @@
       "name": "Queso untar light Philadelphia",
       "packaging": "Tarrina",
       "category": "Charcutería y quesos · Queso untable, fresco y especialidades",
-      "price": 2.9,
-      "reference_price": "10.74",
+      "price": 1.95,
+      "reference_price": "7.22",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/51079/queso-untar-light-philadelphia-tarrina"
     },
@@ -18013,16 +18013,6 @@
       "reference_price": "15.74",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/51044/queso-fresco-vaca-burgo-arias-pack-3"
-    },
-    {
-      "id": "51052",
-      "name": "Mozzarella fresca de vaca Hacendado en perlas",
-      "packaging": "Tarrina",
-      "category": "Charcutería y quesos · Queso untable, fresco y especialidades",
-      "price": 1.9,
-      "reference_price": "6.33",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/51052/mozzarella-fresca-vaca-hacendado-perlas-tarrina"
     },
     {
       "id": "51194",
@@ -19633,16 +19623,6 @@
       "reference_price": "9.17",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/24712/langostino-crudo-ultracongelado-caja"
-    },
-    {
-      "id": "62750",
-      "name": "Gamba arrocera pequeña Hacendado congelada",
-      "packaging": "Caja",
-      "category": "Congelados · Marisco",
-      "price": 6.0,
-      "reference_price": "10.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/62750/gamba-arrocera-pequena-hacendado-congelada-caja"
     },
     {
       "id": "24477",
@@ -22095,6 +22075,16 @@
       "url": "https://tienda.mercadona.es/product/19882/sopa-hortelana-hacendado-bol"
     },
     {
+      "id": "19083",
+      "name": "Caldo de cocido con ibéricos Gourmet Gallina blanca",
+      "packaging": "Brik",
+      "category": "Conservas, caldos y cremas · Sopa y caldo",
+      "price": 1.95,
+      "reference_price": "1.95",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/19083/caldo-cocido-con-ibericos-gourmet-gallina-blanca-brik"
+    },
+    {
       "id": "7313",
       "name": "Caldo de pollo Hacendado",
       "packaging": "Brik",
@@ -22163,16 +22153,6 @@
       "reference_price": "1.95",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/18151/caldo-pollo-con-jamon-iberico-gourmet-gallina-blanca-brik"
-    },
-    {
-      "id": "19083",
-      "name": "Caldo de cocido con ibéricos Gourmet Gallina blanca",
-      "packaging": "Brik",
-      "category": "Conservas, caldos y cremas · Sopa y caldo",
-      "price": 1.95,
-      "reference_price": "1.95",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/19083/caldo-cocido-con-ibericos-gourmet-gallina-blanca-brik"
     },
     {
       "id": "22860",
@@ -25405,6 +25385,16 @@
       "url": "https://tienda.mercadona.es/product/7914/capsulas-ojos-regen-skin-deliplus-tipo-piel-caja"
     },
     {
+      "id": "19058",
+      "name": "Parches hidrogel para ojos Nutritivos Deliplus con própolis, miel y ceramidas",
+      "packaging": "Paquete",
+      "category": "Cuidado facial y corporal · Cuidado e higiene facial",
+      "price": 1.75,
+      "reference_price": "0.88",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/19058/parches-hidrogel-ojos-nutritivos-deliplus-con-propolis-miel-ceramidas-paquete"
+    },
+    {
       "id": "15895",
       "name": "Perlas faciales Q10 Khanya concentrado reafirmante antiarrugas",
       "packaging": "Paquete",
@@ -26323,6 +26313,16 @@
       "reference_price": "1.30",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/20930/gel-bano-frutal-deliplus-piel-normal-botella"
+    },
+    {
+      "id": "18284",
+      "name": "Jabón de manos Vanilla Noir Deliplus",
+      "packaging": "Bote",
+      "category": "Cuidado facial y corporal · Gel y jabón de manos",
+      "price": 1.9,
+      "reference_price": "6.33",
+      "reference_unit": "100 ml",
+      "url": "https://tienda.mercadona.es/product/18284/jabon-manos-vanilla-noir-deliplus-bote"
     },
     {
       "id": "67908",
@@ -27635,16 +27635,6 @@
       "url": "https://tienda.mercadona.es/product/44913/gel-higiene-intima-hidratante-deliplus-bote"
     },
     {
-      "id": "18392",
-      "name": "Tratamiento para uñas aceite Felin Deliplus 161",
-      "packaging": null,
-      "category": "Cuidado facial y corporal · Manicura y pedicura",
-      "price": 3.5,
-      "reference_price": "3.50",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18392/tratamiento-unas-aceite-felin-deliplus-161"
-    },
-    {
       "id": "42222",
       "name": "Tratamiento para uñas base 9 en 1 Deliplus vitaminada y alisadora",
       "packaging": null,
@@ -27683,16 +27673,6 @@
       "reference_price": "3.50",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/21860/tratamiento-unas-base-blanqueante-calcio-deliplus-58"
-    },
-    {
-      "id": "41692",
-      "name": "Laca de uñas manicura francesa Deliplus 01 blanco punta",
-      "packaging": null,
-      "category": "Cuidado facial y corporal · Manicura y pedicura",
-      "price": 2.75,
-      "reference_price": "2.75",
-      "reference_unit": "100 ml",
-      "url": "https://tienda.mercadona.es/product/41692/laca-unas-manicura-francesa-deliplus-01-blanco-punta"
     },
     {
       "id": "41685",
@@ -28149,8 +28129,8 @@
       "name": "Eau de parfum mujer Rouge My Soul",
       "packaging": "Frasco",
       "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 9.5,
-      "reference_price": "95.00",
+      "price": 10.0,
+      "reference_price": "100.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/9938/eau-parfum-mujer-my-soul-rouge-frasco"
     },
@@ -28299,8 +28279,8 @@
       "name": "Eau de parfum mujer Rubis My Soul",
       "packaging": "Frasco",
       "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 13.0,
-      "reference_price": "130.00",
+      "price": 9.0,
+      "reference_price": "90.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/24063/eau-parfum-mujer-rubis-my-soul-frasco"
     },
@@ -28419,8 +28399,8 @@
       "name": "Eau de parfum hombre Noite My Soul",
       "packaging": "Frasco",
       "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 13.0,
-      "reference_price": "130.00",
+      "price": 9.0,
+      "reference_price": "90.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/18257/eau-parfum-hombre-my-soul-noite-frasco"
     },
@@ -28679,8 +28659,8 @@
       "name": "Eau de parfum hombre Virent My Soul",
       "packaging": "Frasco",
       "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 13.0,
-      "reference_price": "130.00",
+      "price": 9.0,
+      "reference_price": "90.00",
       "reference_unit": "100 ml",
       "url": "https://tienda.mercadona.es/product/24062/eau-parfum-hombre-virent-my-soul-frasco"
     },
@@ -28719,8 +28699,8 @@
       "name": "Lote hombre Faris Aqua Royale",
       "packaging": "Caja",
       "category": "Cuidado facial y corporal · Perfume y colonia",
-      "price": 8.0,
-      "reference_price": "8.00",
+      "price": 6.0,
+      "reference_price": "6.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18183/lote-hombre-faris-aqua-royale-caja"
     },
@@ -29079,7 +29059,7 @@
       "name": "Perlas Sol Deliplus",
       "packaging": "Caja",
       "category": "Fitoterapia y parafarmacia · Fitoterapia",
-      "price": 3.9,
+      "price": 4.0,
       "reference_price": "0.13",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/16263/perlas-sol-deliplus-contiene-beta-caroteno-luteina-cobre-caja"
@@ -29479,8 +29459,8 @@
       "name": "Banana",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.19,
-      "reference_price": "1.10",
+      "price": 0.26,
+      "reference_price": "1.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3824/banana-pieza"
     },
@@ -29559,8 +29539,8 @@
       "name": "Manzana roja dulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.4,
-      "reference_price": "2.00",
+      "price": 0.5,
+      "reference_price": "2.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8177/manzana-roja-dulce-pieza"
     },
@@ -29569,8 +29549,8 @@
       "name": "Manzanas rojas dulces",
       "packaging": null,
       "category": "Fruta y verdura · Fruta",
-      "price": 2.9,
-      "reference_price": "1.80",
+      "price": 3.54,
+      "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8280/manzanas-rojas-dulces-bolsa"
     },
@@ -29899,8 +29879,8 @@
       "name": "Granada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.02,
-      "reference_price": "3.00",
+      "price": 0.68,
+      "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3915/granada-pieza"
     },
@@ -29999,8 +29979,8 @@
       "name": "Cogollos de lechuga",
       "packaging": null,
       "category": "Fruta y verdura · Lechuga y ensalada preparada",
-      "price": 1.05,
-      "reference_price": "0.35",
+      "price": 1.0,
+      "reference_price": "0.33",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/69581/cogollos-lechuga-paquete"
     },
@@ -30099,8 +30079,8 @@
       "name": "Escarola rizada cortada y lavada",
       "packaging": "Paquete",
       "category": "Fruta y verdura · Lechuga y ensalada preparada",
-      "price": 1.25,
-      "reference_price": "8.33",
+      "price": 1.0,
+      "reference_price": "6.67",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69720/escarola-rizada-paquete"
     },
@@ -30109,8 +30089,8 @@
       "name": "Escarola rizada",
       "packaging": "Paquete",
       "category": "Fruta y verdura · Lechuga y ensalada preparada",
-      "price": 2.0,
-      "reference_price": "2.00",
+      "price": 1.6,
+      "reference_price": "1.60",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/68233/escarola-rizada-paquete"
     },
@@ -30309,8 +30289,8 @@
       "name": "Cebollas tiernas",
       "packaging": "Manojo",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.7,
-      "reference_price": "0.57",
+      "price": 1.5,
+      "reference_price": "0.50",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/69139/cebollas-tiernas-manojo"
     },
@@ -30469,8 +30449,8 @@
       "name": "Tomates negros",
       "packaging": null,
       "category": "Fruta y verdura · Verdura",
-      "price": 2.94,
-      "reference_price": "2.60",
+      "price": 2.49,
+      "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69976/tomates-kumato-negro-bandeja"
     },
@@ -31319,8 +31299,8 @@
       "name": "Leche semidesnatada Asturiana",
       "packaging": "Pack-6",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 10.02,
-      "reference_price": "1.11",
+      "price": 10.74,
+      "reference_price": "1.19",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10505/leche-semidesnatada-asturiana-pack-6"
     },
@@ -31329,8 +31309,8 @@
       "name": "Leche semidesnatada Asturiana",
       "packaging": "Botella",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 1.67,
-      "reference_price": "1.11",
+      "price": 1.79,
+      "reference_price": "1.19",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10502/leche-semidesnatada-asturiana-botella"
     },
@@ -31529,8 +31509,8 @@
       "name": "Leche desnatada Asturiana",
       "packaging": "Pack-6",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 9.72,
-      "reference_price": "1.08",
+      "price": 10.38,
+      "reference_price": "1.15",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10516/leche-desnatada-asturiana-pack-6"
     },
@@ -31539,8 +31519,8 @@
       "name": "Leche desnatada Asturiana",
       "packaging": "Botella",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 1.62,
-      "reference_price": "1.08",
+      "price": 1.73,
+      "reference_price": "1.15",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10599/leche-desnatada-asturiana-botella"
     },
@@ -31679,8 +31659,8 @@
       "name": "Leche entera Asturiana",
       "packaging": "Pack-6",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 11.34,
-      "reference_price": "1.26",
+      "price": 11.82,
+      "reference_price": "1.31",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10504/leche-entera-asturiana-pack-6"
     },
@@ -31689,8 +31669,8 @@
       "name": "Leche entera Asturiana",
       "packaging": "Botella",
       "category": "Huevos, leche y mantequilla · Leche y bebidas vegetales",
-      "price": 1.89,
-      "reference_price": "1.26",
+      "price": 1.97,
+      "reference_price": "1.31",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/10506/leche-entera-asturiana-botella"
     },
@@ -32679,8 +32659,8 @@
       "name": "Detergente ropa Frescura Bosque Verde líquido",
       "packaging": "Botella",
       "category": "Limpieza y hogar · Detergente y suavizante ropa",
-      "price": 3.5,
-      "reference_price": "1.17",
+      "price": 3.6,
+      "reference_price": "1.20",
       "reference_unit": "lv",
       "url": "https://tienda.mercadona.es/product/18793/detergente-ropa-frescura-bosque-verde-liquido-botella"
     },
@@ -34935,16 +34915,6 @@
       "url": "https://tienda.mercadona.es/product/42314/abrillantador-lavavajillas-liquido-bosque-verde-botella"
     },
     {
-      "id": "12076",
-      "name": "Lavavajillas Todo en 1 Fairy en cápsulas",
-      "packaging": "Paquete",
-      "category": "Limpieza y hogar · Limpieza vajilla",
-      "price": 5.75,
-      "reference_price": "0.16",
-      "reference_unit": "lv",
-      "url": "https://tienda.mercadona.es/product/12076/lavavajillas-1-fairy-pastillas-lavado-maquina-paquete"
-    },
-    {
       "id": "35575",
       "name": "Lavavajillas Bosque Verde en gel",
       "packaging": "Botella",
@@ -36565,16 +36535,6 @@
       "url": "https://tienda.mercadona.es/product/21934/prebase-maquillaje-hydra-deliplus-con-acido-hialuronico"
     },
     {
-      "id": "17938",
-      "name": "Set de rostro Felin Deliplus",
-      "packaging": "Caja",
-      "category": "Maquillaje · Colorete y polvos",
-      "price": 7.5,
-      "reference_price": "7.50",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/17938/set-rostro-felin-deliplus-caja"
-    },
-    {
       "id": "80395",
       "name": "Colorete compacto Blush Mate Deliplus 02 coral",
       "packaging": null,
@@ -37203,16 +37163,6 @@
       "reference_price": "5.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18282/brillo-labios-volumizer-gloss-deliplus-07-rosa-con-acido-hialuronico"
-    },
-    {
-      "id": "18283",
-      "name": "Brillo de labios Volumizer gloss Deliplus 08 rosa perlado con ácido hialurónico",
-      "packaging": null,
-      "category": "Maquillaje · Labios",
-      "price": 5.0,
-      "reference_price": "5.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18283/brillo-labios-volumizer-gloss-deliplus-08-rosa-perlado-con-acido-hialuronico"
     },
     {
       "id": "17657",
@@ -38003,16 +37953,6 @@
       "reference_price": "9.17",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/24712/langostino-crudo-ultracongelado-caja"
-    },
-    {
-      "id": "62750",
-      "name": "Gamba arrocera pequeña Hacendado congelada",
-      "packaging": "Caja",
-      "category": "Marisco y pescado · Marisco",
-      "price": 6.0,
-      "reference_price": "10.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/62750/gamba-arrocera-pequena-hacendado-congelada-caja"
     },
     {
       "id": "87278",
@@ -40175,16 +40115,6 @@
       "url": "https://tienda.mercadona.es/product/38007/alimento-completo-conejos-enanos-granzoo-paquete"
     },
     {
-      "id": "18744",
-      "name": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
-      "packaging": "Pieza",
-      "category": "Panadería y pastelería · Bollería de horno",
-      "price": 1.0,
-      "reference_price": "10.53",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza"
-    },
-    {
       "id": "18747",
       "name": "Pepitos rellenos de crema con cobertura de cacao",
       "packaging": "Bandeja",
@@ -40413,6 +40343,16 @@
       "reference_price": "12.86",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/24583/croissant-relleno-cacao-32-pieza"
+    },
+    {
+      "id": "18744",
+      "name": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
+      "packaging": "Pieza",
+      "category": "Panadería y pastelería · Bollería de horno",
+      "price": 1.0,
+      "reference_price": "10.53",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza"
     },
     {
       "id": "84284",
@@ -41065,16 +41005,6 @@
       "url": "https://tienda.mercadona.es/product/85745/cortadillo-cabello-angel-muralla"
     },
     {
-      "id": "85713",
-      "name": "Hojaldrada La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.16,
-      "reference_price": "4.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85713/hojaldrada-muralla"
-    },
-    {
       "id": "18752",
       "name": "Hojaldrada de crema La Muralla",
       "packaging": null,
@@ -41289,8 +41219,8 @@
       "name": "Levadura fresca Levital",
       "packaging": "Paquete",
       "category": "Panadería y pastelería · Harina y preparado repostería",
-      "price": 0.5,
-      "reference_price": "10.00",
+      "price": 0.4,
+      "reference_price": "8.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/87811/levadura-fresca-levital-paquete"
     },
@@ -41499,8 +41429,8 @@
       "name": "Masa para empanadillas y postres Buitoni",
       "packaging": "Paquete",
       "category": "Panadería y pastelería · Harina y preparado repostería",
-      "price": 1.25,
-      "reference_price": "7.81",
+      "price": 1.05,
+      "reference_price": "6.56",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/63440/masa-empanadillas-postres-buitoni-paquete"
     },
