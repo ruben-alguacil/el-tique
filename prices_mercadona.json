@@ -1,7 +1,7 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-26T11:26:31Z",
+  "updated_at": "2026-12-27T11:35:05Z",
   "product_count": 4698,
   "products": [
     {
@@ -6885,16 +6885,6 @@
       "url": "https://tienda.mercadona.es/product/16285/barritas-barquillo-kit-kat-banadas-chocolate-con-leche-nestle-paquete"
     },
     {
-      "id": "21688",
-      "name": "Barritas crujientes Hacendado recubiertas de chocolate con leche",
-      "packaging": "Paquete",
-      "category": "Azúcar, caramelos y chocolate · Chocolate",
-      "price": 1.0,
-      "reference_price": "15.38",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/21688/barritas-crujientes-hacendado-recubiertas-chocolate-con-leche-paquete"
-    },
-    {
       "id": "24568",
       "name": "Barritas de barquillo Cheesecake Caramel Hacendado con cobertura blanca y relleno sabor cheesecake",
       "packaging": "Paquete",
@@ -12679,8 +12669,8 @@
       "name": "Medio cochinillo congelado",
       "packaging": "Pieza",
       "category": "Carne · Carne congelada",
-      "price": 39.1,
-      "reference_price": "11.50",
+      "price": 45.9,
+      "reference_price": "13.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/2120/medio-cochinillo-congelado-pieza"
     },
@@ -18489,8 +18479,8 @@
       "name": "Medio cochinillo congelado",
       "packaging": "Pieza",
       "category": "Congelados · Carne",
-      "price": 39.1,
-      "reference_price": "11.50",
+      "price": 45.9,
+      "reference_price": "13.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/2120/medio-cochinillo-congelado-pieza"
     },
@@ -21955,6 +21945,16 @@
       "url": "https://tienda.mercadona.es/product/35662/crema-setas-starlux-con-champinones-knorr-brick"
     },
     {
+      "id": "8447",
+      "name": "Crema de marisco Hacendado",
+      "packaging": "Brik",
+      "category": "Conservas, caldos y cremas · Gazpacho y cremas",
+      "price": 2.0,
+      "reference_price": "4.00",
+      "reference_unit": "L",
+      "url": "https://tienda.mercadona.es/product/8447/crema-marisco-hacendado-brick"
+    },
+    {
       "id": "35870",
       "name": "Crema de calabacín Hacendado",
       "packaging": "Bol",
@@ -24245,6 +24245,16 @@
       "url": "https://tienda.mercadona.es/product/35798/balsamo-after-shave-sensitive-deliplus-0-alcohol-antiedad-bote"
     },
     {
+      "id": "60836",
+      "name": "Lote corporal hombre Dark Temptation Axe",
+      "packaging": null,
+      "category": "Cuidado facial y corporal · Afeitado y cuidado para hombre",
+      "price": 12.0,
+      "reference_price": "12.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/60836/lote-corporal-hombre-axe-dark-temptation-contiene-desodorante-body-spray-150-ml-gel-ducha-250-ml-after-shave-100-ml-mini-desodorante-body-spray-35-ml-neceser"
+    },
+    {
       "id": "60658",
       "name": "Loción after shave Fresh Deliplus con alcohol",
       "packaging": "Bote",
@@ -25623,16 +25633,6 @@
       "reference_price": "1.50",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/13576/recambios-maquinilla-depilacion-deliplus-body-system-6-hojas-caja"
-    },
-    {
-      "id": "12754",
-      "name": "Cuchillas para perfilar cejas y vello facial Deliplus",
-      "packaging": "Paquete",
-      "category": "Cuidado facial y corporal · Depilación",
-      "price": 2.8,
-      "reference_price": "2.80",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/12754/cuchillas-perfilar-cejas-vello-facial-deliplus-paquete"
     },
     {
       "id": "60670",
@@ -28695,6 +28695,16 @@
       "url": "https://tienda.mercadona.es/product/18186/lote-hombre-960-volt"
     },
     {
+      "id": "60836",
+      "name": "Lote corporal hombre Dark Temptation Axe",
+      "packaging": null,
+      "category": "Cuidado facial y corporal · Perfume y colonia",
+      "price": 12.0,
+      "reference_price": "12.00",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/60836/lote-corporal-hombre-axe-dark-temptation-contiene-desodorante-body-spray-150-ml-gel-ducha-250-ml-after-shave-100-ml-mini-desodorante-body-spray-35-ml-neceser"
+    },
+    {
       "id": "46806",
       "name": "Lote hombre Dj Mariio",
       "packaging": "Caja",
@@ -29459,7 +29469,7 @@
       "name": "Manzana Golden",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.4,
+      "price": 0.38,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3028/manzana-golden-pieza"
@@ -29479,7 +29489,7 @@
       "name": "Pera Conferencia",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.38,
+      "price": 0.4,
       "reference_price": "2.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3119/pera-conferencia-pieza"
@@ -29559,7 +29569,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 2.91,
+      "price": 3.2,
       "reference_price": "2.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29569,7 +29579,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 4.82,
+      "price": 4.86,
       "reference_price": "1.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29699,7 +29709,7 @@
       "name": "Aguacate",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.23,
+      "price": 1.29,
       "reference_price": "5.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza"
@@ -29719,7 +29729,7 @@
       "name": "Piña",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.22,
+      "price": 3.23,
       "reference_price": "1.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3076/pina-pieza"
@@ -29759,7 +29769,7 @@
       "name": "Mango",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.59,
+      "price": 1.65,
       "reference_price": "3.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3050/mango-pieza"
@@ -29769,7 +29779,7 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 2.84,
+      "price": 2.7,
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
@@ -29829,7 +29839,7 @@
       "name": "Granada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.72,
+      "price": 0.74,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3915/granada-pieza"
@@ -30159,7 +30169,7 @@
       "name": "Patata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.44,
+      "price": 0.46,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69066/patata-pieza"
@@ -30209,7 +30219,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.92,
+      "price": 0.87,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -30229,7 +30239,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.31,
+      "price": 2.18,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30329,7 +30339,7 @@
       "name": "Tomate ensalada",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.7,
+      "price": 0.68,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
@@ -30429,7 +30439,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.63,
+      "price": 1.67,
       "reference_price": "3.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30569,7 +30579,7 @@
       "name": "Coliflor",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.64,
+      "price": 2.52,
       "reference_price": "2.05",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69220/coliflor-pieza"
@@ -30759,7 +30769,7 @@
       "name": "Brócoli",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.05,
+      "price": 1.03,
       "reference_price": "2.70",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69580/brocoli-pieza"
@@ -30769,7 +30779,7 @@
       "name": "Berenjena",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.84,
+      "price": 0.81,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza"
@@ -37025,16 +37035,6 @@
       "url": "https://tienda.mercadona.es/product/18239/kit-makeup-rainbow-deliplus"
     },
     {
-      "id": "18276",
-      "name": "Brillo de labios Volumizer gloss Deliplus 01 transparente con ácido hialurónico",
-      "packaging": null,
-      "category": "Maquillaje · Labios",
-      "price": 5.0,
-      "reference_price": "5.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18276/brillo-labios-volumizer-gloss-deliplus-01-transparente-con-acido-hialuronico"
-    },
-    {
       "id": "18277",
       "name": "Brillo de labios Volumizer gloss Deliplus 02 transparente perlado con ácido hialurónico",
       "packaging": null,
@@ -37053,16 +37053,6 @@
       "reference_price": "5.00",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/18278/brillo-labios-volumizer-gloss-deliplus-03-nude-con-acido-hialuronico"
-    },
-    {
-      "id": "18279",
-      "name": "Brillo de labios Volumizer gloss Deliplus 04 nude rosado con ácido hialurónico",
-      "packaging": null,
-      "category": "Maquillaje · Labios",
-      "price": 5.0,
-      "reference_price": "5.00",
-      "reference_unit": "ud",
-      "url": "https://tienda.mercadona.es/product/18279/brillo-labios-volumizer-gloss-deliplus-04-nude-rosado-con-acido-hialuronico"
     },
     {
       "id": "18280",
@@ -40843,16 +40833,6 @@
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/85780/mantecado-limon-sin-azucar-anadido-muralla"
-    },
-    {
-      "id": "85845",
-      "name": "Mantecado de cacao sin gluten La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.2,
-      "reference_price": "4.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85845/mantecado-cacao-sin-gluten-muralla"
     },
     {
       "id": "85715",
@@ -45225,6 +45205,16 @@
       "url": "https://tienda.mercadona.es/product/22311/natillas-sabor-vainilla-proteinas-hacendado-12-g-proteinas-pack-4"
     },
     {
+      "id": "21061",
+      "name": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
+      "packaging": null,
+      "category": "Postres y yogures · Flan y natillas",
+      "price": 1.75,
+      "reference_price": "3.65",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4"
+    },
+    {
       "id": "68172",
       "name": "Gelatina sabor fresa Hacendado",
       "packaging": "Pack-6",
@@ -45443,6 +45433,16 @@
       "reference_price": "6.38",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/9905/mousse-sabor-chocolate-proteinas-hacendado-10-g-proteinas"
+    },
+    {
+      "id": "21061",
+      "name": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
+      "packaging": null,
+      "category": "Postres y yogures · Gelatina y otros postres",
+      "price": 1.75,
+      "reference_price": "3.65",
+      "reference_unit": "kg",
+      "url": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4"
     },
     {
       "id": "22311",
