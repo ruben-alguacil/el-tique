@@ -1,8 +1,8 @@
 {
   "store": "Mercadona",
   "region": "Madrid capital",
-  "updated_at": "2026-12-31T12:52:25Z",
-  "product_count": 4644,
+  "updated_at": "2027-01-01T13:23:41Z",
+  "product_count": 4636,
   "products": [
     {
       "id": "4241",
@@ -9845,16 +9845,6 @@
       "url": "https://tienda.mercadona.es/product/23862/sidra-asturiana-mayu-botellin"
     },
     {
-      "id": "28811",
-      "name": "Sidra El Gaitero",
-      "packaging": "Botella",
-      "category": "Bodega · Sidra y cava",
-      "price": 2.8,
-      "reference_price": "3.73",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/28811/sidra-gaitero-botella"
-    },
-    {
       "id": "28898",
       "name": "Sidra natural Polían",
       "packaging": "Botella",
@@ -9903,16 +9893,6 @@
       "reference_price": "8.75",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/22977/cava-brut-cabre-sabate-benjamin"
-    },
-    {
-      "id": "28949",
-      "name": "Cava brut Señorío De Requena",
-      "packaging": "Botella",
-      "category": "Bodega · Sidra y cava",
-      "price": 3.4,
-      "reference_price": "4.53",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/28949/cava-brut-senorio-requena-botella"
     },
     {
       "id": "28908",
@@ -20895,16 +20875,6 @@
       "url": "https://tienda.mercadona.es/product/18552/almejones-natural-cono-sur-lata"
     },
     {
-      "id": "23531",
-      "name": "Zamburiñas en salsa de vieira Hacendado",
-      "packaging": "Lata",
-      "category": "Conservas, caldos y cremas · Berberechos y mejillones",
-      "price": 2.05,
-      "reference_price": "18.47",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/23531/zamburinas-salsa-vieira-hacendado-lata"
-    },
-    {
       "id": "18579",
       "name": "Almejas blancas del norte al natural Hacendado",
       "packaging": "Lata",
@@ -29279,7 +29249,7 @@
       "name": "Manzana roja acidulce",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 0.58,
+      "price": 0.55,
       "reference_price": "2.40",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/8175/manzana-roja-acidulce-pieza"
@@ -29299,7 +29269,7 @@
       "name": "Medio melón piel de sapo",
       "packaging": "1/2 Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 2.87,
+      "price": 2.94,
       "reference_price": "2.35",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3515/medio-melon-piel-sapo-12-pieza"
@@ -29309,7 +29279,7 @@
       "name": "Melón piel de sapo",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 4.62,
+      "price": 4.6,
       "reference_price": "1.95",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3506/melon-piel-sapo-pieza"
@@ -29439,7 +29409,7 @@
       "name": "Aguacate",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 1.51,
+      "price": 1.46,
       "reference_price": "5.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3830/aguacate-pieza"
@@ -29459,7 +29429,7 @@
       "name": "Piña",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 3.15,
+      "price": 3.18,
       "reference_price": "1.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3076/pina-pieza"
@@ -29509,7 +29479,7 @@
       "name": "Papaya",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Fruta",
-      "price": 2.94,
+      "price": 3.04,
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/3026/papaya-pieza"
@@ -29889,7 +29859,7 @@
       "name": "Patata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.46,
+      "price": 0.44,
       "reference_price": "1.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69066/patata-pieza"
@@ -29939,7 +29909,7 @@
       "name": "Batata",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.71,
+      "price": 0.74,
       "reference_price": "2.55",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69239/batata-pieza"
@@ -29959,7 +29929,7 @@
       "name": "Yuca",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 2.18,
+      "price": 2.08,
       "reference_price": "3.30",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza"
@@ -30139,7 +30109,7 @@
       "name": "Rama de Tomates",
       "packaging": "Granel",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.95,
+      "price": 1.92,
       "reference_price": "2.60",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69487/rama-tomates-granel"
@@ -30149,7 +30119,7 @@
       "name": "Tomate rosa",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.38,
+      "price": 1.35,
       "reference_price": "2.50",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69444/tomate-rosa-pieza"
@@ -30259,7 +30229,7 @@
       "name": "Calabacín blanco",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.66,
+      "price": 0.77,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69339/calabacin-blanco-pieza"
@@ -30329,7 +30299,7 @@
       "name": "Col lombarda",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 1.78,
+      "price": 1.8,
       "reference_price": "2.00",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69251/col-lombarda-pieza"
@@ -30489,7 +30459,7 @@
       "name": "Berenjena",
       "packaging": "Pieza",
       "category": "Fruta y verdura · Verdura",
-      "price": 0.86,
+      "price": 0.84,
       "reference_price": "2.20",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/69326/berenjena-pieza"
@@ -35003,6 +34973,16 @@
       "reference_price": "0.28",
       "reference_unit": "ud",
       "url": "https://tienda.mercadona.es/product/22633/plato-rojo-decorado-navidad-bosque-verde-desechable-23-cm-paquete"
+    },
+    {
+      "id": "86473",
+      "name": "Bandeja oro redonda Navidad Bosque Verde",
+      "packaging": "Paquete",
+      "category": "Limpieza y hogar · Menaje y conservación de alimentos",
+      "price": 2.6,
+      "reference_price": "0.52",
+      "reference_unit": "ud",
+      "url": "https://tienda.mercadona.es/product/86473/bandeja-bali-roja-redonda-bosque-verde-desechable-29-cm-paquete"
     },
     {
       "id": "22634",
@@ -40295,16 +40275,6 @@
       "url": "https://tienda.mercadona.es/product/85795/hojaldre-cabello-angel-hacendado"
     },
     {
-      "id": "22139",
-      "name": "Rollo con sabor nata Hacendado",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.24,
-      "reference_price": "5.75",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/22139/rollo-con-sabor-nata-hacendado"
-    },
-    {
       "id": "15842",
       "name": "Rosquito frito con azúcar Hacendado",
       "packaging": null,
@@ -40415,26 +40385,6 @@
       "url": "https://tienda.mercadona.es/product/85705/mantecado-coco-muralla"
     },
     {
-      "id": "85780",
-      "name": "Mantecado de limón sin azúcar añadido La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.22,
-      "reference_price": "4.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85780/mantecado-limon-sin-azucar-anadido-muralla"
-    },
-    {
-      "id": "85845",
-      "name": "Mantecado de cacao sin gluten La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.2,
-      "reference_price": "4.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85845/mantecado-cacao-sin-gluten-muralla"
-    },
-    {
       "id": "85715",
       "name": "Hojaldrada al chocolate La Muralla",
       "packaging": null,
@@ -40443,16 +40393,6 @@
       "reference_price": "4.90",
       "reference_unit": "kg",
       "url": "https://tienda.mercadona.es/product/85715/hojaldrada-chocolate-muralla"
-    },
-    {
-      "id": "85745",
-      "name": "Cortadillo de cabello de Ángel La Muralla",
-      "packaging": null,
-      "category": "Panadería y pastelería · Bollería envasada",
-      "price": 0.28,
-      "reference_price": "4.90",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/85745/cortadillo-cabello-angel-muralla"
     },
     {
       "id": "18752",
@@ -45435,16 +45375,6 @@
       "url": "https://tienda.mercadona.es/product/12753/bebida-lactea-desnatada-sabor-fresa-platano-proteinas-hacendado-0-mg-174-g-proteinas-botella"
     },
     {
-      "id": "19985",
-      "name": "Bebida láctea sabor stracciatella +Proteínas 20 g 0% azúcares añadidos",
-      "packaging": "Botella",
-      "category": "Postres y yogures · Yogures líquidos",
-      "price": 1.15,
-      "reference_price": "4.11",
-      "reference_unit": "kg",
-      "url": "https://tienda.mercadona.es/product/19985/bebida-lactea-desnatada-sabor-stracciatella-proteinas-hacendado-0-azucares-anadidos-20-g-proteinas-botella"
-    },
-    {
       "id": "21625",
       "name": "Batido lácteo sabor café +Proteínas 30 g",
       "packaging": "Brik",
@@ -45873,16 +45803,6 @@
       "reference_price": "0.95",
       "reference_unit": "L",
       "url": "https://tienda.mercadona.es/product/86385/fruta-leche-tropical-hacendado-sin-azucares-anadidos-brick"
-    },
-    {
-      "id": "86386",
-      "name": "Fruta + leche tropical Hacendado sin azúcares añadidos",
-      "packaging": null,
-      "category": "Zumos · Fruta variada",
-      "price": 1.0,
-      "reference_price": "1.01",
-      "reference_unit": "L",
-      "url": "https://tienda.mercadona.es/product/86386/fruta-leche-tropical-hacendado-sin-azucares-anadidos"
     },
     {
       "id": "86387",
